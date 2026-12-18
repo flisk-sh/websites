@@ -81,7 +81,7 @@ test("build writes the site and an open copy of the data", () => {
     const data = JSON.parse(readFileSync(out + "sites.json", "utf8"));
     expect(data.sites.length).toBe(sites.length);
     expect(data.models[0].name).toBe("GPT-6.3 Astra");
-    expect(readFileSync(out + "CNAME", "utf8").trim()).toBe("websites.flisk.si");
+    expect(readFileSync(out + "robots.txt", "utf8")).toContain("https://websites.flisk.si/sitemap.xml");
     expect(readFileSync(out + "app.js", "utf8")).toContain("MAX_PICKS");
   } finally {
     rmSync(out, { recursive: true, force: true });
