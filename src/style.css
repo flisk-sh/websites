@@ -147,6 +147,11 @@ a:hover { text-decoration-thickness: 2px; }
 .cat tbody tr:last-child td { border-bottom: 0; }
 .cat tbody tr:hover { background: var(--accent-tint); }
 .cat tr.picked { background: var(--accent-tint); }
+/* A click anywhere on a row (a card on a phone) opens the site: the title link is stretched over the
+   whole row, so the click lands on a real link. The other links and the Compare box sit above it. */
+.cat tbody tr { position: relative; cursor: pointer; }
+.c-site .t::after { content: ""; position: absolute; inset: 0; }
+.c-site .prev, .c-site .play, .c-by a, .pick { position: relative; z-index: 1; }
 .c-site { width: 44%; }
 .c-site .t { color: var(--text); font-weight: 600; text-decoration: none; }
 .c-site .t:hover { text-decoration: underline; }
