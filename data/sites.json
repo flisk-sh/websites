@@ -3,6 +3,8 @@
   "id": "spawn-co-mattshumer-aftershock",
   "title": "A destruction game from one prompt",
   "url": "https://www.spawn.co/@mattshumer/aftershock",
+  "preview": "https://www.spawn.co/api/og/box?owner=mattshumer&game=aftershock&pic=face&k=um8z1s",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -20,6 +22,7 @@
   "id": "blackrain-last-district-7gz-tokengremlin-chatgpt-site",
   "title": "A Three.js browser game with 80 Blender meshes",
   "url": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -37,6 +40,8 @@
   "id": "games-tslop-org-slopwater",
   "title": "Slopwater, an underwater game you can play in the browser",
   "url": "https://games.tslop.org/slopwater/",
+  "preview": "https://games.tslop.org/slopwater/share.jpg",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -139,6 +144,8 @@
   "id": "1956-litbase-hu",
   "title": "A game about the 1956 Hungarian revolution",
   "url": "https://1956.litbase.hu/",
+  "preview": "https://1956.litbase.hu/corvin-share.jpg",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -156,6 +163,8 @@
   "id": "changfeng-guizang-op7418-chatgpt-site",
   "title": "A mech flight game from a six-hour persistent run",
   "url": "https://changfeng-guizang.op7418.chatgpt.site/",
+  "preview": "https://changfeng-guizang.op7418.chatgpt.site/cover.jpg",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -207,6 +216,8 @@
   "id": "patch-gg-blendi-the-wandering-house",
   "title": "A Howl's Moving Castle-inspired game, one shot",
   "url": "https://patch.gg/blendi/the-wandering-house",
+  "preview": "https://patch.gg/api/cards/block/blendi/the-wandering-house?v=1308ba2dc2ddb949",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -224,6 +235,8 @@
   "id": "arena-gtsfun-com",
   "title": "A game built after seeing what others made",
   "url": "https://arena.gtsfun.com/",
+  "preview": "https://arena.gtsfun.com/arena-share.png",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -326,6 +339,7 @@
   "id": "sudestada-firt-chatgpt-site",
   "title": "A realistic FPS set in Buenos Aires",
   "url": "https://sudestada.firt.chatgpt.site/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -428,6 +442,8 @@
   "id": "astrocade-com-s-kckhjofiur",
   "title": "A racing game in 29 minutes",
   "url": "https://www.astrocade.com/s/KcKHjOFiUR",
+  "preview": "https://d16qq0o35va7kz.cloudfront.net/images/Google_117549887446603479892/1797059503840_01M9MHFSQ043QT3VHK3GX4Z8VG.jpg?width=900&format=jpeg&quality=80&frame=first",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -462,6 +478,7 @@
   "id": "sepehr071-github-io-sunflower-drive",
   "title": "A game made in 20 minutes with no image API",
   "url": "https://sepehr071.github.io/sunflower-drive",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -598,6 +615,7 @@
   "id": "heisei-game-castle-pages-dev",
   "title": "A game built in about an hour",
   "url": "https://heisei-game-castle.pages.dev/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -615,6 +633,7 @@
   "id": "astraboy-sky-circuit-vercel-app",
   "title": "A character modeled, rigged and animated through fal MCP",
   "url": "https://astraboy-sky-circuit.vercel.app/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -683,6 +702,7 @@
   "id": "bubbbly-com-games-konbini-html",
   "title": "A Blender game scene and characters the model designed",
   "url": "https://www.bubbbly.com/games/konbini.html",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -734,6 +754,7 @@
   "id": "astra63-3d-worlds-midori-tatsuta-workers-dev",
   "title": "A game base built in Blender overnight",
   "url": "https://astra63-3d-worlds.midori-tatsuta.workers.dev/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -768,6 +789,8 @@
   "id": "stillwater-aquarium-vercel-app",
   "title": "A 3D aquarium simulation game",
   "url": "https://stillwater-aquarium.vercel.app/",
+  "preview": "https://stillwater-aquarium.vercel.app/assets/water-garden-v014.jpg",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -887,6 +910,7 @@
   "id": "sepehr071-github-io-interstellar-tars",
   "title": "Interstellar's docking scene as a 3D game",
   "url": "https://sepehr071.github.io/interstellar-tars/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -921,6 +945,7 @@
   "id": "card-fi-com-cardverse",
   "title": "A card game from 81 card images",
   "url": "https://card-fi.com/cardverse/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1193,6 +1218,7 @@
   "id": "vesperborn-vercel-app",
   "title": "A Warframe-style game built in one prompt",
   "url": "https://vesperborn.vercel.app/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1210,6 +1236,8 @@
   "id": "opengame-io-fate-og-warfare",
   "title": "OG Snipes remixed into two new games",
   "url": "https://opengame.io/@fate/og-warfare",
+  "preview": "https://opengame.io/api/og/game/m9udc3nq4k/card?v=2&d=18&a=9080ff8f&o=1&s=plain",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1414,6 +1442,8 @@
   "id": "sunbreak-gt-vercel-app",
   "title": "A racing game with a car model redone in Blender",
   "url": "https://sunbreak-gt.vercel.app/",
+  "preview": "https://sunbreak-gt.vercel.app/cover.jpg",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1499,6 +1529,7 @@
   "id": "agoeldi-com-alpenrush",
   "title": "A GTA-style game set in the author's hometown, with trailer",
   "url": "https://agoeldi.com/alpenrush",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1533,6 +1564,8 @@
   "id": "spawn-co-25th-back-door-play",
   "title": "A zombie arena game in one shot",
   "url": "https://www.spawn.co/@25th/back-door/play",
+  "preview": "https://www.spawn.co/api/og/box?owner=25th&game=back-door&pic=face&k=1e5y4zx",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1550,6 +1583,7 @@
   "id": "sunbreak-skate-bay-toastydish-chatgpt-site",
   "title": "Sunbreak Skate, a 3D skateboarding game",
   "url": "https://sunbreak-skate-bay.toastydish.chatgpt.site/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1601,6 +1635,8 @@
   "id": "superteam-fun-earn-hackathon-long-tail",
   "title": "A hackathon game the model talked the author into",
   "url": "https://superteam.fun/earn/hackathon/long-tail",
+  "preview": "https://superteam.fun/assets/hackathon/long-tail/og.png",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1652,6 +1688,7 @@
   "id": "iron-harbor-city-notf0208-chatgpt-site",
   "title": "Iron Harbor City, a city-smashing game",
   "url": "https://iron-harbor-city.notf0208.chatgpt.site/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1720,6 +1757,8 @@
   "id": "cosmintrica-itch-io-still",
   "title": "Exploring behind the painted hills of a game jam entry",
   "url": "https://cosmintrica.itch.io/still",
+  "preview": "https://img.itch.zone/aW1nLzMyMzQ5MDk4LnBuZw==/original/D6Q%2BOD.png",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
@@ -1822,6 +1861,7 @@
   "id": "next-bounty-crewota-com",
   "title": "A card game where your card is the next bounty",
   "url": "https://next-bounty.crewota.com/",
+  "games": true,
   "kind": "games",
   "website": false,
   "made_with": [
