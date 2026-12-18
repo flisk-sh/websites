@@ -1,0 +1,1838 @@
+[
+ {
+  "id": "spawn-co-mattshumer-aftershock",
+  "title": "A destruction game from one prompt",
+  "url": "https://www.spawn.co/@mattshumer/aftershock",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@mattshumer_",
+  "post": "https://x.com/mattshumer_/status/2131474253505573013",
+  "posted": "2026-12-11",
+  "views": 7269113,
+  "likes": 17089,
+  "what": "A browser game where you wreck buildings and watch them come apart. The author says GPT-6.3 Astra made it in one go, and it is playable.",
+  "source": "flowith"
+ },
+ {
+  "id": "blackrain-last-district-7gz-tokengremlin-chatgpt-site",
+  "title": "A Three.js browser game with 80 Blender meshes",
+  "url": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@TokenGremlin",
+  "post": "https://x.com/TokenGremlin/status/2131546330287784256",
+  "posted": "2026-12-12",
+  "views": 1950617,
+  "likes": 8548,
+  "what": "A Three.js browser game whose 80 meshes came from Python scripts run in Blender; the author says it took 50 minutes and 2% of the Pro quota. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "games-tslop-org-slopwater",
+  "title": "Slopwater, an underwater game you can play in the browser",
+  "url": "https://games.tslop.org/slopwater/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@theo",
+  "post": "https://x.com/theo/status/2131472985521607127",
+  "posted": "2026-12-11",
+  "views": 811500,
+  "likes": 9157,
+  "what": "A 3D game about exploring under the sea, made as a step up from the author's earlier “Fishslop” model test. It is live in the browser.",
+  "source": "flowith"
+ },
+ {
+  "id": "finnardley-com-plugin",
+  "title": "A Kurzgesagt-style video made entirely in code",
+  "url": "https://finnardley.com/plugin",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@finnardley",
+  "post": "https://x.com/finnardley/status/2131719018994139469",
+  "posted": "2026-12-12",
+  "views": 399406,
+  "likes": 3577,
+  "what": "A 49-second animated explainer in the style of Kurzgesagt, built in code with no AI video model; the author says it took one prompt and shares the workflow.",
+  "source": "flowith"
+ },
+ {
+  "id": "damkit-pages-dev",
+  "title": "Something built in 3 minutes from a free starter file",
+  "url": "https://damkit.pages.dev/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@DamianoNotes",
+  "post": "https://x.com/DamianoNotes/status/2131809442039505022",
+  "posted": "2026-12-12",
+  "views": 399241,
+  "likes": 1979,
+  "what": "A 72-second video the author says was ideated and made entirely by the model with no references, plus a playbook of skills and prompts. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "cloud-lab-lovis-vercel-app",
+  "title": "Cloud Lab, a WebGL cloud you can slice and fly through",
+  "url": "https://cloud-lab-lovis.vercel.app/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@OdinLovis",
+  "post": "https://x.com/OdinLovis/status/2131825651758125216",
+  "posted": "2026-12-12",
+  "views": 215043,
+  "likes": 1860,
+  "what": "A WebGL library based on research into cloud light scattering: cut a cloud open, shift the sun, and fly through the opening in real time. Code and demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "bustan-al-naseem-n200n-chatgpt-site",
+  "title": "A 3D demo that runs on phones too",
+  "url": "https://bustan-al-naseem.n200n.chatgpt.site/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@NawafAi_",
+  "post": "https://x.com/NawafAi_/status/2131899404621922799",
+  "posted": "2026-12-12",
+  "views": 180458,
+  "likes": 3053,
+  "what": "A 3D demo the author says took about 4 hours with Astra and runs on phones as well; demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "jimliu-github-io-taohuayuan",
+  "title": "The Peach Blossom Spring retold as an interactive scene",
+  "url": "https://jimliu.github.io/taohuayuan/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@dotey",
+  "post": "https://x.com/dotey/status/2131909617349480880",
+  "posted": "2026-12-13",
+  "views": 153206,
+  "likes": 1031,
+  "what": "A 4-minute rework of Peach Blossom Spring with falling petals, fish, chickens, an ox and a pavilion, revised many times; code and demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "1956-litbase-hu",
+  "title": "A game about the 1956 Hungarian revolution",
+  "url": "https://1956.litbase.hu/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@bella_artur",
+  "post": "https://x.com/bella_artur/status/2131719671632306414",
+  "posted": "2026-12-12",
+  "views": 134106,
+  "likes": 552,
+  "what": "A playable game about the 1956 Hungarian revolution that the author says came from one shot; demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "changfeng-guizang-op7418-chatgpt-site",
+  "title": "A mech flight game from a six-hour persistent run",
+  "url": "https://changfeng-guizang.op7418.chatgpt.site/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@op7418",
+  "post": "https://x.com/op7418/status/2132077646934888751",
+  "posted": "2026-12-13",
+  "views": 131939,
+  "likes": 992,
+  "what": "A playable mech flying game; the author says it came from 6 hours in persistent mode. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "metro-paris-simulator-openai-chatgpt-site",
+  "title": "The Paris Métro as a browser simulation, on live data",
+  "url": "https://metro-paris-simulator.openai.chatgpt.site/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@Dimillian",
+  "post": "https://x.com/Dimillian/status/2131480908460957867",
+  "posted": "2026-12-11",
+  "views": 131759,
+  "likes": 1454,
+  "what": "A browser simulation of the Paris Métro fed by live traffic data, with a map and a HUD. You can ride along as a passenger or drive the train. It is online.",
+  "source": "flowith"
+ },
+ {
+  "id": "finnardley-com-kitss",
+  "title": "A 3D map channel recreated from one prompt",
+  "url": "https://finnardley.com/kitss",
+  "kind": "agents",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@finnardley",
+  "post": "https://x.com/finnardley/status/2131856696058560600",
+  "posted": "2026-12-12",
+  "views": 114143,
+  "likes": 908,
+  "what": "A 61-second recreation of a large 3D map video channel; the author says one prompt and $0 on video generation, with a free workflow and skill. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "patch-gg-blendi-the-wandering-house",
+  "title": "A Howl's Moving Castle-inspired game, one shot",
+  "url": "https://patch.gg/blendi/the-wandering-house",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@BlendiByl",
+  "post": "https://x.com/BlendiByl/status/2131625330167402954",
+  "posted": "2026-12-12",
+  "views": 104969,
+  "likes": 928,
+  "what": "A 36-second game inspired by Howl's Moving Castle; the author says it came from one shot and was faster and cheaper than with Fable 5.2. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "arena-gtsfun-com",
+  "title": "A game built after seeing what others made",
+  "url": "https://arena.gtsfun.com/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@gtsplayground",
+  "post": "https://x.com/gtsplayground/status/2131813319468302489",
+  "posted": "2026-12-12",
+  "views": 97891,
+  "likes": 1646,
+  "what": "A 41-second game clip with a demo link; the post only says the author was inspired by what others built and gives no details.",
+  "source": "flowith"
+ },
+ {
+  "id": "lumakeys-app",
+  "title": "An original piano piece composed by the model",
+  "url": "https://lumakeys.app/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@rvm0n_",
+  "post": "https://x.com/rvm0n_/status/2131476626332692831",
+  "posted": "2026-12-11",
+  "views": 97205,
+  "likes": 536,
+  "what": "A 72-second original piano piece the model composed on request, with a demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "lab-finiyang-com-navigator-station",
+  "title": "Astra Max vs Gemini 4 Neon, one-file offline game",
+  "url": "https://lab.finiyang.com/#navigator-station",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@FiniYang",
+  "post": "https://x.com/FiniYang/status/2129492154401624361",
+  "posted": "2026-12-06",
+  "views": 90052,
+  "likes": 229,
+  "what": "Both models got the same prompt at top thinking levels for a playable single file; Astra took 42 min 57 s, 636 KB, 618k faces, Neon 22 min 56 s, 648 KB, 92k.",
+  "source": "flowith"
+ },
+ {
+  "id": "atlas-finiyang-com-works-navigator-station",
+  "title": "Astra Max vs Gemini 4 Neon, one-file offline game",
+  "url": "https://atlas.finiyang.com/works/navigator-station/",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@FiniYang",
+  "post": "https://x.com/FiniYang/status/2129492154401624361",
+  "posted": "2026-12-06",
+  "views": 90052,
+  "likes": 229,
+  "what": "Both models got the same prompt at top thinking levels for a playable single file; Astra took 42 min 57 s, 636 KB, 618k faces, Neon 22 min 56 s, 648 KB, 92k.",
+  "source": "flowith"
+ },
+ {
+  "id": "cpp-3d-styles-petergostev-chatgpt-site",
+  "title": "630 reusable styles for C++ videos",
+  "url": "https://cpp-3d-styles.petergostev.chatgpt.site/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@petergostev",
+  "post": "https://x.com/petergostev/status/2131482853779349679",
+  "posted": "2026-12-11",
+  "views": 89555,
+  "likes": 1324,
+  "what": "A 43-second tour of a site and repository with 630 reusable styles for making C++ videos with the model; you can point an agent at the repo.",
+  "source": "flowith"
+ },
+ {
+  "id": "stickstyle-pages-dev",
+  "title": "A free kit for Zelva-style 2.5D animation",
+  "url": "https://stickstyle.pages.dev/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@caesarscales",
+  "post": "https://x.com/caesarscales/status/2131859999366475925",
+  "posted": "2026-12-12",
+  "views": 84484,
+  "likes": 763,
+  "what": "A 115-second sample of Zelva-style 2.5D animation, with a free kit the author built to recreate the style. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "sudestada-firt-chatgpt-site",
+  "title": "A realistic FPS set in Buenos Aires",
+  "url": "https://sudestada.firt.chatgpt.site/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@maxifirtman",
+  "post": "https://x.com/maxifirtman/status/2131550554119655506",
+  "posted": "2026-12-12",
+  "views": 84396,
+  "likes": 670,
+  "what": "A first-person shooter set in Buenos Aires with a trailer and a demo link; the author says the game and trailer took 1 hour 12 minutes.",
+  "source": "flowith"
+ },
+ {
+  "id": "thehype-news-gpt-6-3-astra",
+  "title": "Rebuilding an xQc rant in voxels: Astra vs Fable 5.2",
+  "url": "https://thehype.news/gpt-6-3-astra/",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@thehypedotnews",
+  "post": "https://x.com/thehypedotnews/status/2131475901363671415",
+  "posted": "2026-12-11",
+  "views": 74908,
+  "likes": 608,
+  "what": "From the same clip, both models rebuilt an xQc rant as voxels synced to his voice, in a 31-second comparison; both ran through aimlapi.",
+  "source": "flowith"
+ },
+ {
+  "id": "100toolkit-com-blog-uvb-76",
+  "title": "A video built from a Soviet manual and chat logs",
+  "url": "https://100toolkit.com/blog/uvb-76/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@prywatnik",
+  "post": "https://x.com/prywatnik/status/2132073878906114232",
+  "posted": "2026-12-13",
+  "views": 73500,
+  "likes": 496,
+  "what": "A 24-second video with a demo link; the author says it drew on a 1986 Soviet manual and 3,759 logged messages.",
+  "source": "flowith"
+ },
+ {
+  "id": "flowith-ai-github-io-openshanshui-examples-web",
+  "title": "A flight over mountains painted with Nano Banana 3",
+  "url": "https://flowith-ai.github.io/OpenShanshui/examples/web/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@DerekNee",
+  "post": "https://x.com/DerekNee/status/2131346725185175783",
+  "posted": "2026-12-11",
+  "views": 70541,
+  "likes": 607,
+  "what": "A 30-second flight over mountains: Nano Banana 3 painted them and Blender path-traced the flight; Codex and Claude Code built it on a Flowith canvas. Code and demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "play-vibeland-org-mosaic-city",
+  "title": "A walk around a generated district",
+  "url": "https://play.vibeland.org/mosaic/city",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@alxdos_",
+  "post": "https://x.com/alxdos_/status/2131484345588412811",
+  "posted": "2026-12-11",
+  "views": 61501,
+  "likes": 256,
+  "what": "A 69-second walk around a district that Astra just made, with two demo links.",
+  "source": "flowith"
+ },
+ {
+  "id": "play-vibeland-org-mosaic-6j8of9la",
+  "title": "A walk around a generated district",
+  "url": "https://play.vibeland.org/mosaic/6j8of9la",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@alxdos_",
+  "post": "https://x.com/alxdos_/status/2131484345588412811",
+  "posted": "2026-12-11",
+  "views": 61501,
+  "likes": 256,
+  "what": "A 69-second walk around a district that Astra just made, with two demo links.",
+  "source": "flowith"
+ },
+ {
+  "id": "astrocade-com-s-kckhjofiur",
+  "title": "A racing game in 29 minutes",
+  "url": "https://www.astrocade.com/s/KcKHjOFiUR",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@PlayAstrocade",
+  "post": "https://x.com/PlayAstrocade/status/2131795096723206491",
+  "posted": "2026-12-12",
+  "views": 57733,
+  "likes": 299,
+  "what": "A racing game that the author says came from one shot in 29 minutes. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "fuckscales-com",
+  "title": "A 77-second Blender animation in two hours",
+  "url": "https://www.fuckscales.com/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@fuckscales",
+  "post": "https://x.com/fuckscales/status/2131810880660840745",
+  "posted": "2026-12-12",
+  "views": 53023,
+  "likes": 435,
+  "what": "A 77-second Blender animation that the author says took 2 hours using a skill they share for free; demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "sepehr071-github-io-sunflower-drive",
+  "title": "A game made in 20 minutes with no image API",
+  "url": "https://sepehr071.github.io/sunflower-drive",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@looper_in_time",
+  "post": "https://x.com/looper_in_time/status/2131687745214914763",
+  "posted": "2026-12-12",
+  "views": 52088,
+  "likes": 846,
+  "what": "A game the author says took 20 minutes, with the model making everything itself and no image API used. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "lessons-sh",
+  "title": "A short video built with GPT Image",
+  "url": "https://lessons.sh/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@leodev",
+  "post": "https://x.com/leodev/status/2131561469754192173",
+  "posted": "2026-12-12",
+  "views": 44628,
+  "likes": 854,
+  "what": "An 18-second video the model made from scratch with GPT Image; a demo is linked, and the author comments on how it threatens authentic content.",
+  "source": "flowith"
+ },
+ {
+  "id": "vivarium-12-vercel-app",
+  "title": "A Blender and Three.js scene from one prompt",
+  "url": "https://vivarium-12.vercel.app/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@RobinDenmark",
+  "post": "https://x.com/RobinDenmark/status/2131846968884306429",
+  "posted": "2026-12-12",
+  "views": 43615,
+  "likes": 559,
+  "what": "A 54-second 3D piece using Blender and Three.js; the author says one prompt and about 8 hours, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "suno-com-playlist-b5adcaec-2cb5-4c26-93f3-adb91037bc95",
+  "title": "Songs made with Suno inside ChatGPT",
+  "url": "https://suno.com/playlist/b5adcaec-2cb5-4c26-93f3-adb91037bc95",
+  "kind": "av",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@minchoi",
+  "post": "https://x.com/minchoi/status/2131525452095230302",
+  "posted": "2026-12-11",
+  "views": 37308,
+  "likes": 197,
+  "what": "A 52-second clip of songs made with Suno inside ChatGPT, tested with Astra; two demo links.",
+  "source": "flowith"
+ },
+ {
+  "id": "suno-com-mcp",
+  "title": "Songs made with Suno inside ChatGPT",
+  "url": "https://suno.com/mcp",
+  "kind": "av",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@minchoi",
+  "post": "https://x.com/minchoi/status/2131525452095230302",
+  "posted": "2026-12-11",
+  "views": 37308,
+  "likes": 197,
+  "what": "A 52-second clip of songs made with Suno inside ChatGPT, tested with Astra; two demo links.",
+  "source": "flowith"
+ },
+ {
+  "id": "imax-seat-view-jp-spicyadage9-chatgpt-site",
+  "title": "A site for exploring an IMAX theatre",
+  "url": "https://imax-seat-view-jp.spicyadage9.chatgpt.site/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@IMAX_cinema",
+  "post": "https://x.com/IMAX_cinema/status/2131909783947280497",
+  "posted": "2026-12-13",
+  "views": 30769,
+  "likes": 389,
+  "what": "A 17-second look at a site for exploring the inside of an IMAX theatre. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "studio-tripo3d-ai",
+  "title": "A rally truck from Tripo in a built scene",
+  "url": "https://studio.tripo3d.ai/?invite_code=ZROJ51&irpid=8399052&im_ref=&sharedid=&irgwc=1&afsrc=1",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@N1njaCodex",
+  "post": "https://x.com/N1njaCodex/status/2131343973155582452",
+  "posted": "2026-12-11",
+  "views": 30675,
+  "likes": 162,
+  "what": "A 20-second scene around a rally truck modelled in Tripo, with a demo link; the author says it took 25 minutes and cost $15.45.",
+  "source": "flowith"
+ },
+ {
+  "id": "davewang-ai-resources-ai-emotion-tracker",
+  "title": "A due diligence method built with Codex",
+  "url": "https://www.davewang.ai/resources/ai-emotion-tracker",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@DaveWangMIA",
+  "post": "https://x.com/DaveWangMIA/status/2131706340586447064",
+  "posted": "2026-12-12",
+  "views": 28459,
+  "likes": 228,
+  "what": "A new approach to due diligence that the author says was built from one Codex prompt, shown in a 22-second clip with a demo link; the post gives few details.",
+  "source": "flowith"
+ },
+ {
+  "id": "heisei-game-castle-pages-dev",
+  "title": "A game built in about an hour",
+  "url": "https://heisei-game-castle.pages.dev/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@jigyodebug",
+  "post": "https://x.com/jigyodebug/status/2131909098488975433",
+  "posted": "2026-12-13",
+  "views": 27600,
+  "likes": 38,
+  "what": "A game the author made with the model; they say it took about an hour including tuning, and a playable demo is linked, but the post doesn't describe it.",
+  "source": "flowith"
+ },
+ {
+  "id": "astraboy-sky-circuit-vercel-app",
+  "title": "A character modeled, rigged and animated through fal MCP",
+  "url": "https://astraboy-sky-circuit.vercel.app/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@fal",
+  "post": "https://x.com/fal/status/2131547952401309803",
+  "posted": "2026-12-12",
+  "views": 24701,
+  "likes": 178,
+  "what": "Codex with the fal MCP and Blender modeled, rigged and animated a character for a game; a demo and a YouTube video are linked. Posted by fal, a tool vendor.",
+  "source": "flowith"
+ },
+ {
+  "id": "punto-de-vista-firt-chatgpt-site",
+  "title": "A video and site to win over a skeptic",
+  "url": "https://punto-de-vista.firt.chatgpt.site/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@maxifirtman",
+  "post": "https://x.com/maxifirtman/status/2131574080411161073",
+  "posted": "2026-12-12",
+  "views": 23804,
+  "likes": 203,
+  "what": "A 48-second video from a prompt asking it to surprise someone who doubts it is different; the model also made an interactive site, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "every-to-vibe-check-gpt-6-3",
+  "title": "An interactive tour refined over several feedback rounds",
+  "url": "https://every.to/vibe-check/gpt-6-3",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@kplikethebird",
+  "post": "https://x.com/kplikethebird/status/2131467795992842345",
+  "posted": "2026-12-11",
+  "views": 22735,
+  "likes": 78,
+  "what": "A guided tour that took several rounds of feedback and some time in persistent mode; the author compares it with Opus 5.5 and Claude Fable, and a demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "nayuengin-github-io-nano-banana-parallax-demo-astra",
+  "title": "A web demo combined with Nano Banana 3",
+  "url": "https://nayuengin.github.io/nano-banana-parallax-demo-astra/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@nayuengin",
+  "post": "https://x.com/nayuengin/status/2131488846974210187",
+  "posted": "2026-12-11",
+  "views": 19271,
+  "likes": 240,
+  "what": "A 35-second demo that combines Astra with Nano Banana 3, with a demo link; the post doesn't say much else about what it is.",
+  "source": "flowith"
+ },
+ {
+  "id": "bubbbly-com-games-konbini-html",
+  "title": "A Blender game scene and characters the model designed",
+  "url": "https://www.bubbbly.com/games/konbini.html",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@ann_nnng",
+  "post": "https://x.com/ann_nnng/status/2131697001763148184",
+  "posted": "2026-12-12",
+  "views": 16694,
+  "likes": 297,
+  "what": "A 45-second Blender game scene whose scene and characters the author says the model designed itself, first time using Blender with it. Demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "amirmushich-com-lab-trace",
+  "title": "A tool that turns videos into stylized 3D depth scans",
+  "url": "https://amirmushich.com/lab/trace/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@AmirMushich",
+  "post": "https://x.com/AmirMushich/status/2131752179845546132",
+  "posted": "2026-12-12",
+  "views": 15647,
+  "likes": 310,
+  "what": "A tool that 3D-scans a video, adds tracking-style graphics and shows the depth scan; the author says it took about 2 hours, and links a demo.",
+  "source": "flowith"
+ },
+ {
+  "id": "joka-qiaomu-ai",
+  "title": "A promo video for the Joka poster tool",
+  "url": "https://joka.qiaomu.ai/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@vista8",
+  "post": "https://x.com/vista8/status/2131543626572501395",
+  "posted": "2026-12-12",
+  "views": 13280,
+  "likes": 62,
+  "what": "A 20-second promo for Joka, a tool that turns text into Xiaohongshu posters; the author says it took 2 minutes, and code and demo links are included.",
+  "source": "flowith"
+ },
+ {
+  "id": "astra63-3d-worlds-midori-tatsuta-workers-dev",
+  "title": "A game base built in Blender overnight",
+  "url": "https://astra63-3d-worlds.midori-tatsuta.workers.dev/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@midori_tatsuta",
+  "post": "https://x.com/midori_tatsuta/status/2131616322828288062",
+  "posted": "2026-12-12",
+  "views": 12242,
+  "likes": 38,
+  "what": "A 30-second test of a game foundation that the author says the model built in Blender while they slept; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "manuxr-vercel-app",
+  "title": "A whole video edit from one prompt",
+  "url": "https://manuxr.vercel.app/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@manucastilloll",
+  "post": "https://x.com/manucastilloll/status/2131986566335655977",
+  "posted": "2026-12-13",
+  "views": 11981,
+  "likes": 71,
+  "what": "A 20-second edit that the author says was made with a single prompt; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "stillwater-aquarium-vercel-app",
+  "title": "A 3D aquarium simulation game",
+  "url": "https://stillwater-aquarium.vercel.app/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@DeryaTR_",
+  "post": "https://x.com/DeryaTR_/status/2131476340490580220",
+  "posted": "2026-12-11",
+  "views": 11843,
+  "likes": 180,
+  "what": "A 3D aquarium simulation game the author built with Astra, shown in a 90-second video, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "nodeloc-com",
+  "title": "SVG and 3D code tests that ran first time",
+  "url": "https://www.nodeloc.com/",
+  "kind": "visuals",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@airekeblz",
+  "post": "https://x.com/airekeblz/status/2131719325484773400",
+  "posted": "2026-12-12",
+  "views": 11002,
+  "likes": 34,
+  "what": "A 6-second clip with demo links; the author says the SVG came out right in one pass and the 3D code ran with zero edits.",
+  "source": "flowith"
+ },
+ {
+  "id": "idc-new-ulzix-com-svcaittokens-models-11",
+  "title": "SVG and 3D code tests that ran first time",
+  "url": "https://idc-new.ulzix.com/svcaittokens/models/11",
+  "kind": "visuals",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@airekeblz",
+  "post": "https://x.com/airekeblz/status/2131719325484773400",
+  "posted": "2026-12-12",
+  "views": 11002,
+  "likes": 34,
+  "what": "A 6-second clip with demo links; the author says the SVG came out right in one pass and the 3D code ran with zero edits.",
+  "source": "flowith"
+ },
+ {
+  "id": "afterlight-piscine-des-ormes-openai-chatgpt-site",
+  "title": "A demo the author praises",
+  "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@Dimillian",
+  "post": "https://x.com/Dimillian/status/2132078156685464015",
+  "posted": "2026-12-13",
+  "views": 10653,
+  "likes": 200,
+  "what": "A 56-second demo with a link; the post only says the model did well on it and does not say what it is.",
+  "source": "flowith"
+ },
+ {
+  "id": "toys-jamesomalley-co-uk-conwayhall3d",
+  "title": "A 3D demo from an hour on extra-high",
+  "url": "https://toys.jamesomalley.co.uk/conwayhall3d/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@Psythor",
+  "post": "https://x.com/Psythor/status/2131533997901517224",
+  "posted": "2026-12-11",
+  "views": 9711,
+  "likes": 97,
+  "what": "A 3D piece with a live demo link; the author says the model was given one hour on extra-high mode, and the post doesn't describe the scene.",
+  "source": "flowith"
+ },
+ {
+  "id": "typed-page",
+  "title": "Holiday upgrades to a typewriter writing app",
+  "url": "https://typed.page/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@clairevo",
+  "post": "https://x.com/clairevo/status/2131523754757083497",
+  "posted": "2026-12-11",
+  "views": 9178,
+  "likes": 47,
+  "what": "A typewriter-style writing app gets a holiday setting, two new typewriters, cloud saves, Google Docs sync, journal prompts with AI feedback and faster typing.",
+  "source": "flowith"
+ },
+ {
+  "id": "drift-house-thebuggeddev-chatgpt-site",
+  "title": "Astra 6.3 compared with 6.2 and others",
+  "url": "https://drift-house.thebuggeddev.chatgpt.site/",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@thebuggeddev",
+  "post": "https://x.com/thebuggeddev/status/2131671616786763783",
+  "posted": "2026-12-12",
+  "views": 8911,
+  "likes": 226,
+  "what": "A 51-second side-by-side of GPT-6.3 Astra against GPT-6.2 Astra and other models, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "sepehr071-github-io-interstellar-tars",
+  "title": "Interstellar's docking scene as a 3D game",
+  "url": "https://sepehr071.github.io/interstellar-tars/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@looper_in_time",
+  "post": "https://x.com/looper_in_time/status/2132028190524621077",
+  "posted": "2026-12-13",
+  "views": 8694,
+  "likes": 138,
+  "what": "The docking scene from Interstellar rebuilt as a 3D game, with no external APIs according to the author; code and a demo are linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "bibleprove-com-ark-tour",
+  "title": "Noah's Ark built as a 3D scene",
+  "url": "https://bibleprove.com/ark-tour/?lang=en&v=5",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@XRXLukePark",
+  "post": "https://x.com/XRXLukePark/status/2131824549230784640",
+  "posted": "2026-12-12",
+  "views": 8591,
+  "likes": 265,
+  "what": "A 24-second Noah's Ark scene with a demo link; the author says the first working version took about 40 minutes.",
+  "source": "flowith"
+ },
+ {
+  "id": "card-fi-com-cardverse",
+  "title": "A card game from 81 card images",
+  "url": "https://card-fi.com/cardverse/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@lengs4189",
+  "post": "https://x.com/lengs4189/status/2131647663456358447",
+  "posted": "2026-12-12",
+  "views": 8123,
+  "likes": 44,
+  "what": "The author gave Codex 81 card images and got a playable game; they say Astra at High took 20 minutes and 20% of a Plus account's quota. A demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "nayuengin-github-io-astra63-showcase",
+  "title": "Eight different websites generated on the spot",
+  "url": "https://nayuengin.github.io/astra63-showcase/",
+  "kind": "ui",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@nayuengin",
+  "post": "https://x.com/nayuengin/status/2131523629599068393",
+  "posted": "2026-12-11",
+  "views": 8118,
+  "likes": 91,
+  "what": "The author asked the model for 8 different websites straight out, without references, to test its web design; a demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "youtubetoguitartabs-com",
+  "title": "A decision model for guitar tab transcription",
+  "url": "https://youtubetoguitartabs.com/",
+  "kind": "engineering",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@swaglord__420",
+  "post": "https://x.com/swaglord__420/status/2131934513991495809",
+  "posted": "2026-12-13",
+  "views": 7333,
+  "likes": 105,
+  "what": "The author switched the decision model to Astra in an open-source tool using GAPS and Basic Pitch, which matched 74 of 76 string and fret positions; code and demo linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "soko-banteg-xyz",
+  "title": "An agent solving all 66 Sokoban rooms",
+  "url": "https://soko.banteg.xyz/",
+  "kind": "agents",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@banteg",
+  "post": "https://x.com/banteg/status/2131525062448853061",
+  "posted": "2026-12-11",
+  "views": 6726,
+  "likes": 63,
+  "what": "A run clearing 66 of 66 Sokoban rooms from screenshots and keypresses only; the author says it took 2h 49m and $29.44, faster and cheaper than Claude Fable.",
+  "source": "flowith"
+ },
+ {
+  "id": "cloud-swords-everminddevtool-chatgpt-site",
+  "title": "A Mortal Cultivation style piece tied to memory",
+  "url": "https://cloud-swords.everminddevtool.chatgpt.site/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@ElliotChen",
+  "post": "https://x.com/ElliotChen/status/2131647654858023241",
+  "posted": "2026-12-12",
+  "views": 6069,
+  "likes": 36,
+  "what": "A 16-second piece in the style of Mortal Cultivation that also ties into memory; the author says it was one-shot and links a demo.",
+  "source": "flowith"
+ },
+ {
+  "id": "hand-lyart-vercel-app",
+  "title": "A site to prove the 3D is modeled in code",
+  "url": "https://hand-lyart.vercel.app/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@korodesign",
+  "post": "https://x.com/korodesign/status/2131712937610154175",
+  "posted": "2026-12-12",
+  "views": 5152,
+  "likes": 86,
+  "what": "The author modeled a 3D scene only in code, drew it with Three.js, then made an interactive website so doubters can try it; a demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "gnejjvcq-python-half-box-apps-2-websson-cloud-app",
+  "title": "A Hakimi-chan character modeled in pure code",
+  "url": "https://gnejjvcq-python-half-box.apps-2.websson.cloud/app/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@half_of_snow",
+  "post": "https://x.com/half_of_snow/status/2131692091889811761",
+  "posted": "2026-12-12",
+  "views": 4834,
+  "likes": 31,
+  "what": "A 16-second 3D model of the character Hakimi-chan that the author says is modeled in pure code; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "programe-ai",
+  "title": "A trailer made from a landing page redesign",
+  "url": "https://programe.ai/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@quintanilha",
+  "post": "https://x.com/quintanilha/status/2131524827253293117",
+  "posted": "2026-12-11",
+  "views": 4374,
+  "likes": 146,
+  "what": "The author asked the model for a trailer based on a landing page redesign and says it did it in one shot; a demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "capy-ai-open-source",
+  "title": "An introduction video for Capy",
+  "url": "https://capy.ai/open-source",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@lnkiai",
+  "post": "https://x.com/lnkiai/status/2131699738562920888",
+  "posted": "2026-12-12",
+  "views": 4293,
+  "likes": 43,
+  "what": "A 24-second introduction video for Capy with a demo link; the author is pleased with the quality.",
+  "source": "flowith"
+ },
+ {
+  "id": "threejseval-com-vote",
+  "title": "Eiffel Tower in Three.js: four models compared",
+  "url": "https://threejseval.com/vote",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@NicolaManzini",
+  "post": "https://x.com/NicolaManzini/status/2131492458253123928",
+  "posted": "2026-12-11",
+  "views": 4242,
+  "likes": 12,
+  "what": "Eiffel Tower scenes in Three.js from GPT-6.3 Astra, Fable 5.2 High, Gemini 4 Neon High and GPT-6 Astra side by side, with demo links.",
+  "source": "flowith"
+ },
+ {
+  "id": "threejseval-com-models",
+  "title": "Eiffel Tower in Three.js: four models compared",
+  "url": "https://threejseval.com/models?m=gpt-6.3-astra",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@NicolaManzini",
+  "post": "https://x.com/NicolaManzini/status/2131492458253123928",
+  "posted": "2026-12-11",
+  "views": 4242,
+  "likes": 12,
+  "what": "Eiffel Tower scenes in Three.js from GPT-6.3 Astra, Fable 5.2 High, Gemini 4 Neon High and GPT-6 Astra side by side, with demo links.",
+  "source": "flowith"
+ },
+ {
+  "id": "patch-gg-blendi-hydro",
+  "title": "An open-source water simulation",
+  "url": "https://patch.gg/blendi/hydro",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@BlendiByl",
+  "post": "https://x.com/BlendiByl/status/2131872051397062794",
+  "posted": "2026-12-12",
+  "views": 4130,
+  "likes": 120,
+  "what": "A 57-second water simulation the author calls the best they have seen from a model; a demo is linked and the post says it is open source.",
+  "source": "flowith"
+ },
+ {
+  "id": "studio-tripo3d-ai-2",
+  "title": "A Tripo 3D model paired with the model",
+  "url": "https://studio.tripo3d.ai/?invite_code=3UPJM4&irpid=8389352&im_ref=&sharedid=&irgwc=1&afsrc=1",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@pr0mptcat",
+  "post": "https://x.com/pr0mptcat/status/2131467865983431079",
+  "posted": "2026-12-11",
+  "views": 4048,
+  "likes": 72,
+  "what": "A 30-second demo made with Tripo and the model, with a demo link; the post praises the pairing but does not say what it shows.",
+  "source": "flowith"
+ },
+ {
+  "id": "patch-gg-rehan-starfall-vale",
+  "title": "A one-shot demo with a playable link",
+  "url": "https://patch.gg/rehan/starfall-vale",
+  "kind": "more",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@rehan_shei",
+  "post": "https://x.com/rehan_shei/status/2131525096200437919",
+  "posted": "2026-12-11",
+  "views": 3770,
+  "likes": 54,
+  "what": "A 26-second demo the author says was made in one shot; a demo link is attached, and the post doesn't say what it shows.",
+  "source": "flowith"
+ },
+ {
+  "id": "threadline-7re-pages-dev",
+  "title": "A tiny city in pure Three.js",
+  "url": "https://threadline-7re.pages.dev/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@zavrenn",
+  "post": "https://x.com/zavrenn/status/2131843124456521898",
+  "posted": "2026-12-12",
+  "views": 3579,
+  "likes": 55,
+  "what": "A small 3D city built with nothing but Three.js as the author's first test; they say it took many iterations, and a demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "supernatural-ft-vercel-app-dandelion-fireworks",
+  "title": "Dandelion fluff as fireworks",
+  "url": "https://supernatural-ft.vercel.app/dandelion-fireworks/",
+  "kind": "visuals",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@tkm_hmng8",
+  "post": "https://x.com/tkm_hmng8/status/2131700242240442589",
+  "posted": "2026-12-12",
+  "views": 3280,
+  "likes": 22,
+  "what": "A 32-second piece in which dandelion seeds become fireworks, from the request to make that; a demo link is attached.",
+  "source": "flowith"
+ },
+ {
+  "id": "vesperborn-vercel-app",
+  "title": "A Warframe-style game built in one prompt",
+  "url": "https://vesperborn.vercel.app/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@Av1dlive",
+  "post": "https://x.com/Av1dlive/status/2132106300284878972",
+  "posted": "2026-12-13",
+  "views": 3075,
+  "likes": 45,
+  "what": "A Warframe-style game with Unreal Engine, Blender and GPT images. The author says it took 4 h 46 min from one prompt and they had no design experience; demo attached.",
+  "source": "flowith"
+ },
+ {
+  "id": "opengame-io-fate-og-warfare",
+  "title": "OG Snipes remixed into two new games",
+  "url": "https://opengame.io/@fate/og-warfare",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@0xRishi",
+  "post": "https://x.com/0xRishi/status/2131805386512507293",
+  "posted": "2026-12-12",
+  "views": 2854,
+  "likes": 41,
+  "what": "The author says the model turned OG Snipes into OG Warfare and OG Shotties overnight, adding 24 maps and 114 weapons on a kaigen3d base; a demo is linked.",
+  "source": "flowith"
+ },
+ {
+  "id": "cute-finiyang-com-play-mochi-cat-neon",
+  "title": "Three demos against Gemini 4 Neon, posted before release",
+  "url": "https://cute.finiyang.com/play/mochi-cat-neon/",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@FiniYang",
+  "post": "https://x.com/FiniYang/status/2131455847901585500",
+  "posted": "2026-12-11",
+  "views": 2745,
+  "likes": 10,
+  "what": "A 26-second comparison with Gemini 4 Neon and three demo links; the author says they couldn't wait, so it isn't clear the clip is Astra's.",
+  "source": "flowith"
+ },
+ {
+  "id": "cute-finiyang-com-play-mochi-cat-astra",
+  "title": "Three demos against Gemini 4 Neon, posted before release",
+  "url": "https://cute.finiyang.com/play/mochi-cat-astra/",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@FiniYang",
+  "post": "https://x.com/FiniYang/status/2131455847901585500",
+  "posted": "2026-12-11",
+  "views": 2745,
+  "likes": 10,
+  "what": "A 26-second comparison with Gemini 4 Neon and three demo links; the author says they couldn't wait, so it isn't clear the clip is Astra's.",
+  "source": "flowith"
+ },
+ {
+  "id": "cute-finiyang-com-mochi-cat",
+  "title": "Three demos against Gemini 4 Neon, posted before release",
+  "url": "https://cute.finiyang.com/#mochi-cat",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@FiniYang",
+  "post": "https://x.com/FiniYang/status/2131455847901585500",
+  "posted": "2026-12-11",
+  "views": 2745,
+  "likes": 10,
+  "what": "A 26-second comparison with Gemini 4 Neon and three demo links; the author says they couldn't wait, so it isn't clear the clip is Astra's.",
+  "source": "flowith"
+ },
+ {
+  "id": "benchmarks-zzz-link-physics-sandbox-2d-2026-12-13",
+  "title": "2D Physics Sandbox benchmark: agent solutions compared",
+  "url": "https://benchmarks.zzz.link/physics-sandbox-2d/2026-12-13",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@zzz_community",
+  "post": "https://x.com/zzz_community/status/2132004772001845320",
+  "posted": "2026-12-13",
+  "views": 2712,
+  "likes": 33,
+  "what": "A 45-second demo from a harder 2D Physics Sandbox benchmark. The poster says most agents' solutions are buggy, Gemini 4 Neon finished fastest and GPT-6.3 Astra's looks best.",
+  "source": "flowith"
+ },
+ {
+  "id": "dinggao-design",
+  "title": "A 25-second clip from a single sentence",
+  "url": "https://dinggao.design/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@VaneAILab",
+  "post": "https://x.com/VaneAILab/status/2131658419849564343",
+  "posted": "2026-12-12",
+  "views": 2271,
+  "likes": 8,
+  "what": "A 25-second clip that the author says came from just one sentence; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "covelet-oooo-so",
+  "title": "A Three.js remake of the game Sandcastle, plus its launch vi",
+  "url": "https://covelet.oooo.so/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@cats_juice",
+  "post": "https://x.com/cats_juice/status/2131682750428275027",
+  "posted": "2026-12-12",
+  "views": 2233,
+  "likes": 27,
+  "what": "A 20-minute Three.js recreation of Sandcastle, three days before its release, plus a launch video the model made in another 10 minutes. The author says details trail the original.",
+  "source": "flowith"
+ },
+ {
+  "id": "t-me-te-fx2jm5efcxwep",
+  "title": "Video editing compared: Astra, GPT-6.2 and Opus 5.5",
+  "url": "https://t.me/+Te_FX2jm5EfcxwEp",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@codecloude",
+  "post": "https://x.com/codecloude/status/2131716250891845722",
+  "posted": "2026-12-12",
+  "views": 2220,
+  "likes": 33,
+  "what": "The same raw video, prompt and runtime were given to all three models for video editing; the author shares demos of each result.",
+  "source": "flowith"
+ },
+ {
+  "id": "motion-so",
+  "title": "Video editing compared: Astra, GPT-6.2 and Opus 5.5",
+  "url": "https://motion.so/",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@codecloude",
+  "post": "https://x.com/codecloude/status/2131716250891845722",
+  "posted": "2026-12-12",
+  "views": 2220,
+  "likes": 33,
+  "what": "The same raw video, prompt and runtime were given to all three models for video editing; the author shares demos of each result.",
+  "source": "flowith"
+ },
+ {
+  "id": "natamai-com-guitar",
+  "title": "A simulated Beat It solo in the browser",
+  "url": "https://natamai.com/guitar/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@0x0SojalSec",
+  "post": "https://x.com/0x0SojalSec/status/2132046030833353100",
+  "posted": "2026-12-13",
+  "views": 2125,
+  "likes": 21,
+  "what": "A browser demo claimed to simulate the Beat It guitar solo's finger movements and tone in real time; someone else made it and the sharer reacts to it.",
+  "source": "flowith"
+ },
+ {
+  "id": "brusharena-art",
+  "title": "Three models on the same prompts",
+  "url": "https://brusharena.art/",
+  "kind": "compare",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@kickingkeys",
+  "post": "https://x.com/kickingkeys/status/2131777521784107124",
+  "posted": "2026-12-12",
+  "views": 2102,
+  "likes": 43,
+  "what": "A 13-second side-by-side of three models, Astra, Fable 5.2 and Gemini 4 Carbon, each given identical prompts, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "aria-orchestra-carolmonroe-chatgpt-site",
+  "title": "A project built overnight in Codex",
+  "url": "https://aria-orchestra.carolmonroe.chatgpt.site/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@CarolMonroe",
+  "post": "https://x.com/CarolMonroe/status/2131791967181066263",
+  "posted": "2026-12-12",
+  "views": 2050,
+  "likes": 32,
+  "what": "A 60-second demo of one of three projects the author built overnight in Codex; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "sunbreak-gt-vercel-app",
+  "title": "A racing game with a car model redone in Blender",
+  "url": "https://sunbreak-gt.vercel.app/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@0xTanlang",
+  "post": "https://x.com/0xTanlang/status/2131751172973400122",
+  "posted": "2026-12-12",
+  "views": 1991,
+  "likes": 21,
+  "what": "A racing game. The author found the first car too fake and had the model redo it in Blender in a second pass; a demo link is attached.",
+  "source": "flowith"
+ },
+ {
+  "id": "ink-valley-thebuggeddev-chatgpt-site",
+  "title": "A one-minute 3D demo with a link",
+  "url": "https://ink-valley.thebuggeddev.chatgpt.site/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@thebuggeddev",
+  "post": "https://x.com/thebuggeddev/status/2131791788654682219",
+  "posted": "2026-12-12",
+  "views": 1959,
+  "likes": 48,
+  "what": "A 60-second 3D piece with a demo link; the post doesn't say what it shows.",
+  "source": "flowith"
+ },
+ {
+  "id": "every-to-vibe-check-vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough",
+  "title": "A game from a toddler's playroom photo, Astra versus Opus 5.",
+  "url": "https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough",
+  "kind": "compare",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@every",
+  "post": "https://x.com/every/status/2131498531668320674",
+  "posted": "2026-12-11",
+  "views": 1932,
+  "likes": 5,
+  "what": "Both models turned a photo of a toddler's playroom into a game, with a playable demo; the 33-second clip asks which one is more fun.",
+  "source": "flowith"
+ },
+ {
+  "id": "mossmere-netlify-app",
+  "title": "An interactive 3D village in pure code",
+  "url": "https://mossmere.netlify.app/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@MMaxFan",
+  "post": "https://x.com/MMaxFan/status/2131762477323227372",
+  "posted": "2026-12-12",
+  "views": 1873,
+  "likes": 60,
+  "what": "A 3D game village generated in pure code in which every element can be interacted with; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "bdmx-ai",
+  "title": "A promo video, direct output without Blender",
+  "url": "https://bdmx.ai/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@ai_xiaomu",
+  "post": "https://x.com/ai_xiaomu/status/2131567608290034102",
+  "posted": "2026-12-12",
+  "views": 1757,
+  "likes": 2,
+  "what": "A 46-second promo from the model's direct output, with a demo link; the author finds it unremarkable and wonders whether Blender would help.",
+  "source": "flowith"
+ },
+ {
+  "id": "agoeldi-com-alpenrush",
+  "title": "A GTA-style game set in the author's hometown, with trailer",
+  "url": "https://agoeldi.com/alpenrush",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@agoeldi",
+  "post": "https://x.com/agoeldi/status/2131809366533865654",
+  "posted": "2026-12-12",
+  "views": 1524,
+  "likes": 20,
+  "what": "A GTA-style game set in the author's hometown, with a 32-second trailer made from a one-sentence prompt; a demo link is attached.",
+  "source": "flowith"
+ },
+ {
+  "id": "topview-ai-canvas-1ad3404291774fe7acd684a75354e808",
+  "title": "A video made automatically with the Topview plugin",
+  "url": "https://www.topview.ai/canvas/1ad3404291774fe7acd684a75354e808",
+  "kind": "av",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@TopviewAIhq",
+  "post": "https://x.com/TopviewAIhq/status/2131718074797535531",
+  "posted": "2026-12-12",
+  "views": 1438,
+  "likes": 30,
+  "what": "A 30-second video; the account says it was fully automatic with the Topview plugin, the model built 3D assets and animation, and Seedance 2.5 or HappyWan made the demo shot.",
+  "source": "flowith"
+ },
+ {
+  "id": "spawn-co-25th-back-door-play",
+  "title": "A zombie arena game in one shot",
+  "url": "https://www.spawn.co/@25th/back-door/play",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@25THPRMR",
+  "post": "https://x.com/25THPRMR/status/2131526072986460421",
+  "posted": "2026-12-11",
+  "views": 1434,
+  "likes": 30,
+  "what": "A zombie arena game the author says Astra made in one shot; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "sunbreak-skate-bay-toastydish-chatgpt-site",
+  "title": "Sunbreak Skate, a 3D skateboarding game",
+  "url": "https://sunbreak-skate-bay.toastydish.chatgpt.site/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@meow2149",
+  "post": "https://x.com/meow2149/status/2131490628240625900",
+  "posted": "2026-12-11",
+  "views": 1386,
+  "likes": 7,
+  "what": "A 3D skateboarding game deployed on ChatGPT Sites with an online demo; the author says the model handled the complex brief and fine details better than before.",
+  "source": "flowith"
+ },
+ {
+  "id": "supply-madebyoversight-com-sections",
+  "title": "Interactive website ideas turned into a demo",
+  "url": "https://supply.madebyoversight.com/sections",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@MaybeFlorent",
+  "post": "https://x.com/MaybeFlorent/status/2131864746462687374",
+  "posted": "2026-12-12",
+  "views": 1314,
+  "likes": 27,
+  "what": "A 26-second demo of an interactive website; the author gave Astra a few ideas for interactive sites and links the result.",
+  "source": "flowith"
+ },
+ {
+  "id": "ihateprinters-lol",
+  "title": "A demo link shared at launch",
+  "url": "https://ihateprinters.lol/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@notzrout",
+  "post": "https://x.com/notzrout/status/2131501522508988429",
+  "posted": "2026-12-11",
+  "views": 1308,
+  "likes": 6,
+  "what": "A 34-second video with a demo link posted at launch; the post only announces the model and doesn't say what it shows.",
+  "source": "flowith"
+ },
+ {
+  "id": "superteam-fun-earn-hackathon-long-tail",
+  "title": "A hackathon game the model talked the author into",
+  "url": "https://superteam.fun/earn/hackathon/long-tail",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@primenic_eth",
+  "post": "https://x.com/primenic_eth/status/2131792558191755478",
+  "posted": "2026-12-12",
+  "views": 1261,
+  "likes": 13,
+  "what": "A game whose concept GPT-6.3 suggested after the author planned a crypto game; the author says it was rebuilt three days before a hackathon deadline. A demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "breeze-and-easel-vercel-app",
+  "title": "A site that learns to paint",
+  "url": "https://breeze-and-easel.vercel.app/",
+  "kind": "visuals",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@BreezeOg1",
+  "post": "https://x.com/BreezeOg1/status/2132088296180191313",
+  "posted": "2026-12-13",
+  "views": 1217,
+  "likes": 17,
+  "what": "A browser page that first learns how to paint and then paints; the author says it runs locally and uploads nothing. A demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "urologywatch-com-claim",
+  "title": "The Urinary Journey, a drop of water's path",
+  "url": "https://www.urologywatch.com/claim",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@UrologyWatchHQ",
+  "post": "https://x.com/UrologyWatchHQ/status/2131854971666583909",
+  "posted": "2026-12-12",
+  "views": 1195,
+  "likes": 10,
+  "what": "A 65-second film that follows one drop of water from first sip to sample cup, made by a health account with Astra; a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "iron-harbor-city-notf0208-chatgpt-site",
+  "title": "Iron Harbor City, a city-smashing game",
+  "url": "https://iron-harbor-city.notf0208.chatgpt.site/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@BeyondTheBoxCN",
+  "post": "https://x.com/BeyondTheBoxCN/status/2131909467910644115",
+  "posted": "2026-12-13",
+  "views": 1092,
+  "likes": 10,
+  "what": "A game where a green giant cracks roads, throws taxis and collapses buildings; the author says the destruction physics were written in pure Rust, with no engine or PhysX. Someone else made it.",
+  "source": "flowith"
+ },
+ {
+  "id": "kathgarh-vercel-app",
+  "title": "A 3D tour of a proposed farmhouse from 2D plans",
+  "url": "https://kathgarh.vercel.app/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@dhawalupd",
+  "post": "https://x.com/dhawalupd/status/2131629284204892671",
+  "posted": "2026-12-12",
+  "views": 1042,
+  "likes": 17,
+  "what": "A 3D tour of a proposed farmhouse built from 2D plans, with a demo link; the author says it took several iterations.",
+  "source": "flowith"
+ },
+ {
+  "id": "spacedesign-art",
+  "title": "A promo video for a front-end project",
+  "url": "https://spacedesign.art/",
+  "kind": "av",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@kongge_space",
+  "post": "https://x.com/kongge_space/status/2131666117563433201",
+  "posted": "2026-12-12",
+  "views": 973,
+  "likes": 10,
+  "what": "A one-minute promo video; the author finds the front-end look better and about level with Opus 5.5, and a demo link is included.",
+  "source": "flowith"
+ },
+ {
+  "id": "aesty-ai",
+  "title": "A 30-year time jump in Cher's closet",
+  "url": "https://www.aesty.ai/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@nestymee",
+  "post": "https://x.com/nestymee/status/2131709138287911276",
+  "posted": "2026-12-12",
+  "views": 918,
+  "likes": 19,
+  "what": "A 28-second interactive take on Cher's closet from Clueless jumping 30 years to 2026; the author says it was one shot, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "cosmintrica-itch-io-still",
+  "title": "Exploring behind the painted hills of a game jam entry",
+  "url": "https://cosmintrica.itch.io/still",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@cosmintrica",
+  "post": "https://x.com/cosmintrica/status/2131552730711728204",
+  "posted": "2026-12-12",
+  "views": 813,
+  "likes": 7,
+  "what": "A separate Unreal Engine 5.9 copy of the author's AI MegaJam game, with a boy modeled in Tripo Studio; there is a demo, and the scene was recorded frame by frame.",
+  "source": "flowith"
+ },
+ {
+  "id": "skynet2000-github-io-shuiyue-garden",
+  "title": "An interactive pure-code 3D Suzhou garden",
+  "url": "https://skynet2000.github.io/shuiyue-garden/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@skynet_tiantian",
+  "post": "https://x.com/skynet_tiantian/status/2131724497103556907",
+  "posted": "2026-12-12",
+  "views": 760,
+  "likes": 15,
+  "what": "A 3D scene of a Suzhou garden written in pure code and shown as an interactive web page, with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "elloratemples-pages-dev",
+  "title": "The Kailasa Temple at Ellora recreated in 3D",
+  "url": "https://elloratemples.pages.dev/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@sansynx",
+  "post": "https://x.com/sansynx/status/2131654174882632118",
+  "posted": "2026-12-12",
+  "views": 717,
+  "likes": 15,
+  "what": "A 3D recreation of the Kailasa Temple at Ellora, carved from a single rock over 1,200 years ago, as a website with code and a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "que-pareja-padel-juanjosc-chatgpt-site",
+  "title": "A padel-themed demo",
+  "url": "https://que-pareja-padel.juanjosc.chatgpt.site/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@JuanjoSC",
+  "post": "https://x.com/JuanjoSC/status/2131496757951676667",
+  "posted": "2026-12-11",
+  "views": 695,
+  "likes": 2,
+  "what": "A 15-second demo with a link, the author's first test of Astra, aimed at settling a well-known amateur padel argument.",
+  "source": "flowith"
+ },
+ {
+  "id": "forgeax-github-io",
+  "title": "An EVA-01 built from 908 procedural parts",
+  "url": "https://forgeax.github.io/",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@reinhart0413",
+  "post": "https://x.com/reinhart0413/status/2131777345513980415",
+  "posted": "2026-12-12",
+  "views": 552,
+  "likes": 25,
+  "what": "A 44-second EVA-01 scene made with Astra and the open-source ForgeAX engine from 908 procedural 3D parts, with custom WebGPU cel shading that looks 2D; demo link attached.",
+  "source": "flowith"
+ },
+ {
+  "id": "ceddc-ch",
+  "title": "A portfolio website updated with WebGL",
+  "url": "https://ceddc.ch/",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@ceddc",
+  "post": "https://x.com/ceddc/status/2131723434392707348",
+  "posted": "2026-12-12",
+  "views": 486,
+  "likes": 8,
+  "what": "The author's updated portfolio website, built with WebGL, in a 15-second clip with a demo link.",
+  "source": "flowith"
+ },
+ {
+  "id": "next-bounty-crewota-com",
+  "title": "A card game where your card is the next bounty",
+  "url": "https://next-bounty.crewota.com/",
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "gpt-6.3-astra"
+  ],
+  "author": "@creative_wotaku",
+  "post": "https://x.com/creative_wotaku/status/2131620677014913392",
+  "posted": "2026-12-12",
+  "views": 359,
+  "likes": 12,
+  "what": "A simple card game in which the card you play becomes the next bounty target, with a music video the author also had Astra make. A demo link is included.",
+  "source": "flowith"
+ }
+]

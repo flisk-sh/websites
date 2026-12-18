@@ -1,0 +1,89 @@
+import { describe, expect, test } from "bun:test";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { build, esc, load, page } from "../scripts/build";
+
+const { sites, catalog } = load();
+
+describe("data", () => {
+  test("every site has a live https link, a post on X and a model we know", () => {
+    const models = new Set(catalog.models.map((m) => m.id));
+    const kinds = new Set(catalog.kinds.map((k) => k.id));
+    const sources = new Set(catalog.sources.map((s) => s.id));
+    for (const s of sites) {
+      expect(new URL(s.url).protocol).toBe("https:");
+      expect(s.post).toMatch(/^https:\/\/x\.com\/[^/]+\/status\/\d+$/);
+      expect(s.author).toMatch(/^@\S+$/);
+      expect(s.made_with.length).toBeGreaterThan(0);
+      for (const m of s.made_with) expect(models.has(m)).toBe(true);
+      expect(kinds.has(s.kind)).toBe(true);
+      expect(sources.has(s.source)).toBe(true);
+      expect(s.posted).toMatch(/^2026-\d\d-\d\d$/);
+      expect(s.title.length).toBeLessThanOrEqual(80);
+    }
+  });
+
+  test("ids and links are unique, and no tracking tags are left in links", () => {
+    expect(new Set(sites.map((s) => s.id)).size).toBe(sites.length);
+    expect(new Set(sites.map((s) => s.url)).size).toBe(sites.length);
+    for (const s of sites) expect(s.url).not.toContain("utm_");
+  });
+
+  test("no cover pictures are copied: they belong to the people who posted them", () => {
+    const raw = readFileSync(new URL("../data/sites.json", import.meta.url), "utf8");
+    expect(raw).not.toContain("twimg.com");
+    expect(raw).not.toContain('"cover"');
+  });
+
+  test("the copy has no em-dashes", () => {
+    const html = page(sites, catalog);
+    expect(html).not.toContain("—");
+    for (const s of sites) expect(s.title + s.what).not.toContain("—");
+  });
+});
+
+describe("page", () => {
+  const html = page(sites, catalog);
+
+  test("every site is in the HTML, so the list works without JavaScript", () => {
+    for (const s of sites) {
+      expect(html).toContain(`id="${esc(s.id)}"`);
+      expect(html).toContain(`href="${esc(s.url)}"`);
+    }
+  });
+
+  test("there is a Made with filter for OpenAI GPT-6.3 Astra, counting every Astra site", () => {
+    const n = sites.filter((s) => s.made_with.includes("gpt-6.3-astra")).length;
+    expect(html).toMatch(new RegExp(`data-group="made" data-value="gpt-6.3-astra"[^>]*>OpenAI GPT-6.3 Astra <span class="n">${n}</span>`));
+  });
+
+  test("links to other people's sites open safely", () => {
+    const outside = html.match(/<a [^>]*target="_blank"[^>]*>/g) ?? [];
+    expect(outside.length).toBeGreaterThanOrEqual(sites.length * 2);
+    for (const a of outside) expect(a).toContain('rel="noopener noreferrer"');
+  });
+
+  test("it loads the shared Flisk bar and footer", () => {
+    expect(html).toContain('src="https://flisk.si/assets/bar.js"');
+    expect(html).toContain('src="https://flisk.si/assets/footer.js"');
+  });
+
+  test("text from the list is escaped", () => {
+    expect(esc(`<img src=x onerror="a">`)).toBe("&lt;img src=x onerror=&quot;a&quot;&gt;");
+  });
+});
+
+test("build writes the site and an open copy of the data", () => {
+  const out = mkdtempSync(join(tmpdir(), "websites-")) + "/";
+  try {
+    build(out);
+    const data = JSON.parse(readFileSync(out + "sites.json", "utf8"));
+    expect(data.sites.length).toBe(sites.length);
+    expect(data.models[0].name).toBe("GPT-6.3 Astra");
+    expect(readFileSync(out + "CNAME", "utf8").trim()).toBe("websites.flisk.si");
+    expect(readFileSync(out + "app.js", "utf8")).toContain("MAX_PICKS");
+  } finally {
+    rmSync(out, { recursive: true, force: true });
+  }
+});

@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "maker": "OpenAI",
+      "released": "2026-12-11",
+      "page": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+  ],
+  "kinds": [
+    { "id": "games", "name": "Games" },
+    { "id": "3d", "name": "3D" },
+    { "id": "av", "name": "Video and sound" },
+    { "id": "compare", "name": "Model tests" },
+    { "id": "ui", "name": "Interfaces" },
+    { "id": "visuals", "name": "Visuals" },
+    { "id": "agents", "name": "Agents" },
+    { "id": "engineering", "name": "Engineering" },
+    { "id": "more", "name": "More" }
+  ],
+  "sources": [
+    {
+      "id": "flowith",
+      "name": "flowith-ai/awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "licence": "CC0-1.0",
+      "counts_read": "2026-12-14",
+      "listed": "2026-12-18"
+    }
+  ]
+}
