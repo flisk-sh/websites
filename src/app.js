@@ -24,7 +24,10 @@
   var body = document.getElementById("compare-body");
   var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
 
-  var state = { q: "", made: [], kind: "", site: false, sort: "views", pick: [] };
+  var state = { q: "", made: [], kind: "", site: false, dev: "", sort: "views", pick: [] };
+  // The device filter starts on the visitor's own device: phones and tablets (a touch screen as the main
+  // pointer) see the sites that work there. A choice in the address or a click wins, and only those go in the link.
+  var devFromUrl = false;
 
   // Read the state from the address.
   var params = new URLSearchParams(location.search);
@@ -32,6 +35,13 @@
   state.made = (params.get("made") || "").split(",").filter(Boolean);
   state.kind = params.get("kind") || "";
   state.site = params.get("websites") === "1";
+  var dev = params.get("device");
+  if (dev === "mobile" || dev === "desktop" || dev === "any") {
+    state.dev = dev === "any" ? "" : dev;
+    devFromUrl = true;
+  } else {
+    state.dev = window.matchMedia && matchMedia("(pointer: coarse)").matches ? "mobile" : "desktop";
+  }
   state.sort = ["views", "likes", "date"].indexOf(params.get("sort")) >= 0 ? params.get("sort") : "views";
   state.pick = (params.get("pick") || "").split(",").filter(function (id) {
     return document.getElementById(id);
@@ -43,6 +53,7 @@
     if (state.made.length) p.set("made", state.made.join(","));
     if (state.kind) p.set("kind", state.kind);
     if (state.site) p.set("websites", "1");
+    if (devFromUrl) p.set("device", state.dev || "any");
     if (state.sort !== "views") p.set("sort", state.sort);
     if (state.pick.length) p.set("pick", state.pick.join(","));
     var s = p.toString();
@@ -52,6 +63,7 @@
   function matches(tr) {
     var d = tr.dataset;
     if (state.site && d.site !== "1") return false;
+    if (state.dev === "mobile" && d.mobile === "0") return false;
     if (state.kind && d.kind !== state.kind) return false;
     if (state.made.length) {
       var made = d.made.split(" ");
@@ -93,6 +105,7 @@
       if (g === "made") on = state.made.indexOf(v) >= 0;
       if (g === "kind") on = state.kind === v;
       if (g === "site") on = state.site;
+      if (g === "dev") on = state.dev === v;
       c.setAttribute("aria-pressed", on ? "true" : "false");
     });
     if (q.value !== state.q) q.value = state.q;
@@ -126,6 +139,9 @@
         state.kind = state.kind === v ? "" : v;
       } else if (g === "site") {
         state.site = !state.site;
+      } else if (g === "dev") {
+        state.dev = state.dev === v ? "" : v;
+        devFromUrl = true;
       }
       apply();
     });
@@ -138,7 +154,7 @@
   });
   sort.addEventListener("change", function () { state.sort = sort.value; apply(); });
   document.getElementById("clear-filters").addEventListener("click", function () {
-    state.q = ""; state.made = []; state.kind = ""; state.site = false; apply(); q.focus();
+    state.q = ""; state.made = []; state.kind = ""; state.site = false; state.dev = ""; devFromUrl = false; apply(); q.focus();
   });
 
   tbody.addEventListener("change", function (e) {
@@ -206,6 +222,7 @@
     }
     line("Address", function (s) { return el("td", { class: "num muted" }, new URL(s.url).host.replace(/^www\./, "")); });
     line("Kind", function (s) { return el("td", null, (kinds[s.kind] || s.kind) + (s.website ? ", website" : "")); });
+    line("Works on", function (s) { return el("td", null, s.mobile === false ? "Desktop only" : s.mobile ? "Phone, tablet and desktop" : "Not checked"); });
     line("Made with", function (s) { return el("td", null, s.made_with.map(function (m) { return models[m] || m; }).join(", ")); });
     line("By", function (s) { var td = el("td"); td.appendChild(link(s.post, s.author)); return td; });
     line("Views", function (s) {

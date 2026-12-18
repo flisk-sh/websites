@@ -119,3 +119,35 @@ describe("previews and games.flisk.si", () => {
     expect(row).not.toContain("games.flisk.si/play");
   });
 });
+
+describe("device filter", () => {
+  const html = page(sites, catalog);
+
+  test("there is a Works on group with Phone and tablet and Desktop", () => {
+    const n = sites.filter((s) => s.mobile !== false).length;
+    expect(html).toMatch(new RegExp(`data-group="dev" data-value="mobile"[^>]*>Phone and tablet <span class="n">${n}</span>`));
+    expect(html).toMatch(new RegExp(`data-group="dev" data-value="desktop"[^>]*>Desktop <span class="n">${sites.length}</span>`));
+  });
+
+  test("desktop-only sites are marked in the row and hidden from the phone filter", () => {
+    const off = sites.filter((s) => s.mobile === false);
+    expect(off.length).toBeGreaterThan(0);
+    for (const s of off) {
+      const row = html.match(new RegExp(`<tr id="${esc(s.id)}"[\\s\\S]*?</tr>`))![0];
+      expect(row).toContain('data-mobile="0"');
+      expect(row).toContain("Desktop only");
+    }
+    const unknown = sites.find((s) => s.mobile === undefined);
+    if (unknown) expect(html).toMatch(new RegExp(`<tr id="${esc(unknown.id)}"[^>]*data-mobile="1"`));
+  });
+
+  test("the checker: touch controls mean phone, keyboard-only games mean desktop", async () => {
+    const { judge } = await import("../scripts/check-mobile");
+    const vp = '<meta name="viewport" content="width=device-width">';
+    expect(judge(vp, ["addEventListener('touchstart',f)"], "games")).toBe(true);
+    expect(judge(vp, ["addEventListener('keydown',f);addEventListener('pointerdown',g)"], "games")).toBe(false);
+    expect(judge(vp, ["addEventListener('pointerdown',g)"], "3d")).toBe(true);
+    expect(judge(vp, ["addEventListener('keydown',closeOnEsc)"], "ui")).toBe(true);
+    expect(judge("", [], "games")).toBe(null);
+  });
+});

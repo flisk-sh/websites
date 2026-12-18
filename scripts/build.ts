@@ -25,6 +25,9 @@ export type Site = {
   likes: number | null;
   what: string;
   source: string;
+  // Works on a phone or tablet, from scripts/check-mobile.ts. Left out when the check could not tell.
+  mobile?: boolean;
+  mobile_by_hand?: boolean;
 };
 
 type Catalog = {
@@ -64,9 +67,9 @@ function row(s: Site, c: Catalog): string {
   const kind = c.kinds.find((k) => k.id === s.kind)?.name ?? s.kind;
   const models = s.made_with.map((m) => c.models.find((x) => x.id === m)?.name ?? m).join(", ");
   return `
-<tr id="${esc(s.id)}" data-kind="${esc(s.kind)}" data-site="${s.website ? 1 : 0}" data-made="${esc(s.made_with.join(" "))}" data-views="${s.views ?? 0}" data-likes="${s.likes ?? 0}" data-date="${esc(s.posted)}">
+<tr id="${esc(s.id)}" data-kind="${esc(s.kind)}" data-site="${s.website ? 1 : 0}" data-mobile="${s.mobile === false ? 0 : 1}" data-made="${esc(s.made_with.join(" "))}" data-views="${s.views ?? 0}" data-likes="${s.likes ?? 0}" data-date="${esc(s.posted)}">
   <td class="c-site">${s.preview ? `<a class="prev" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${esc(s.preview)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="128" height="72"></a>` : ""}<a class="t" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a><span class="host">${esc(host(s.url))}</span><span class="what">${esc(s.what)}</span>${s.games ? `<a class="play" href="${GAMES_URL}/play/${esc(s.id)}" target="_blank" rel="noopener" data-flisk-event="play_on_games">▶ Play on games.flisk.si</a>` : ""}</td>
-  <td class="c-kind"><span>${esc(kind)}</span>${s.website ? '<span class="tag">Website</span>' : ""}</td>
+  <td class="c-kind"><span>${esc(kind)}</span>${s.website ? '<span class="tag">Website</span>' : ""}${s.mobile === false ? '<span class="tag" title="Needs a keyboard or a mouse">Desktop only</span>' : ""}</td>
   <td class="c-made">${esc(models)}</td>
   <td class="c-by"><a href="${esc(s.post)}" target="_blank" rel="noopener noreferrer" title="The post on X">${esc(s.author)}</a></td>
   <td class="c-num" title="${s.views == null ? "" : full.format(s.views) + " views"}"><span class="lbl">Views </span>${short(s.views)}</td>
@@ -92,8 +95,9 @@ export function page(sites: Site[], c: Catalog): string {
     .map((m) => chip("made", m.id, `${m.maker} ${m.name}`, sites.filter((s) => s.made_with.includes(m.id)).length))
     .join("");
   const nSites = sites.filter((s) => s.website).length;
+  const nMobile = sites.filter((s) => s.mobile !== false).length;
   const title = "Websites: sites made with AI models, side by side";
-  const desc = `${sites.length} live sites people built with ${astra.maker} ${astra.name}. Filter by model and kind, and compare up to four.`;
+  const desc = `${sites.length} live sites people built with ${astra.maker} ${astra.name}. Filter by model, kind and device, and compare up to four.`;
 
   return `<!doctype html>
 <html lang="en">
@@ -160,6 +164,7 @@ export function page(sites: Site[], c: Catalog): string {
   <div class="filters">
     <div class="group" role="group" aria-labelledby="g-made"><span class="glabel" id="g-made">Made with</span>${modelChips}</div>
     <div class="group" role="group" aria-labelledby="g-kind"><span class="glabel" id="g-kind">Kind</span>${chip("site", "1", "Websites", nSites)}${kindChips}</div>
+    <div class="group" role="group" aria-labelledby="g-dev"><span class="glabel" id="g-dev">Works on</span>${chip("dev", "mobile", "Phone and tablet", nMobile)}${chip("dev", "desktop", "Desktop", sites.length)}</div>
   </div>
 
   <p class="count" id="count" aria-live="polite">${sites.length} sites</p>
