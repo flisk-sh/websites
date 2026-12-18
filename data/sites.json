@@ -61,6 +61,7 @@
   "id": "finnardley-com-plugin",
   "title": "A Kurzgesagt-style video made entirely in code",
   "url": "https://finnardley.com/plugin",
+  "preview": "https://finnardley.com/og-vault.jpg?v=3",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -97,6 +98,7 @@
   "id": "cloud-lab-lovis-vercel-app",
   "title": "Cloud Lab, a WebGL cloud you can slice and fly through",
   "url": "https://cloud-lab-lovis.vercel.app/",
+  "preview": "https://cloud-lab-lovis.vercel.app/preview.jpg",
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -132,6 +134,7 @@
   "id": "jimliu-github-io-taohuayuan",
   "title": "The Peach Blossom Spring retold as an interactive scene",
   "url": "https://jimliu.github.io/taohuayuan/",
+  "preview": "https://jimliu.github.io/taohuayuan/cover.jpg",
   "kind": "more",
   "website": true,
   "made_with": [
@@ -207,6 +210,7 @@
   "id": "finnardley-com-kitss",
   "title": "A 3D map channel recreated from one prompt",
   "url": "https://finnardley.com/kitss",
+  "preview": "https://finnardley.com/og-vault.jpg?v=3",
   "kind": "agents",
   "website": false,
   "made_with": [
@@ -265,6 +269,7 @@
   "id": "lumakeys-app",
   "title": "An original piano piece composed by the model",
   "url": "https://lumakeys.app/",
+  "preview": "https://lumakeys.com/media/og.jpg",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -283,6 +288,8 @@
   "id": "lab-finiyang-com-navigator-station",
   "title": "Astra Max vs Gemini 4 Neon, one-file offline game",
   "url": "https://lab.finiyang.com/#navigator-station",
+  "preview": "https://lab.finiyang.com/og-cover.jpg?v=20261219",
+  "games": true,
   "kind": "compare",
   "website": false,
   "made_with": [
@@ -301,6 +308,7 @@
   "id": "atlas-finiyang-com-works-navigator-station",
   "title": "Astra Max vs Gemini 4 Neon, one-file offline game",
   "url": "https://atlas.finiyang.com/works/navigator-station/",
+  "preview": "https://atlas.finiyang.com/works/navigator-station/share.jpg",
   "kind": "compare",
   "website": true,
   "made_with": [
@@ -374,6 +382,7 @@
   "id": "thehype-news-gpt-6-3-astra",
   "title": "Rebuilding an xQc rant in voxels: Astra vs Fable 5.2",
   "url": "https://thehype.news/gpt-6-3-astra/",
+  "preview": "https://thehype.news/content/images/size/w1200/2026/12/headphone-star-ai-core-city-social-card.jpg",
   "kind": "compare",
   "website": true,
   "made_with": [
@@ -392,6 +401,7 @@
   "id": "100toolkit-com-blog-uvb-76",
   "title": "A video built from a Soviet manual and chat logs",
   "url": "https://100toolkit.com/blog/uvb-76/",
+  "preview": "https://100toolkit.com/blog/uvb-76/og.png",
   "kind": "more",
   "website": true,
   "made_with": [
@@ -519,6 +529,7 @@
   "id": "lessons-sh",
   "title": "A short video built with GPT Image",
   "url": "https://lessons.sh/",
+  "preview": "https://lessons.sh/og.png",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -555,6 +566,7 @@
   "id": "suno-com-playlist-b5adcaec-2cb5-4c26-93f3-adb91037bc95",
   "title": "Songs made with Suno inside ChatGPT",
   "url": "https://suno.com/playlist/b5adcaec-2cb5-4c26-93f3-adb91037bc95",
+  "preview": "https://cdn2.suno.ai/image_large_9fb82d33-c585-4197-a281-63e4e5233815.jpeg",
   "kind": "av",
   "website": false,
   "made_with": [
@@ -573,6 +585,7 @@
   "id": "suno-com-mcp",
   "title": "Songs made with Suno inside ChatGPT",
   "url": "https://suno.com/mcp",
+  "preview": "https://cdn-o.suno.com/meta-preview.jpg",
   "kind": "av",
   "website": false,
   "made_with": [
@@ -626,6 +639,7 @@
   "id": "davewang-ai-resources-ai-emotion-tracker",
   "title": "A due diligence method built with Codex",
   "url": "https://www.davewang.ai/resources/ai-emotion-tracker",
+  "preview": "https://www.davewang.ai/images/resources/ai-emotion-tracker-cover.webp",
   "kind": "more",
   "website": true,
   "made_with": [
@@ -700,6 +714,7 @@
   "id": "every-to-vibe-check-gpt-6-3",
   "title": "An interactive tour refined over several feedback rounds",
   "url": "https://every.to/vibe-check/gpt-6-3",
+  "preview": "https://cdn.every.to/uploads/post/cover/4688/full_page_cover_604ecfae47d56f03-cover_33.jpg",
   "kind": "ui",
   "website": true,
   "made_with": [
@@ -754,6 +769,7 @@
   "id": "amirmushich-com-lab-trace",
   "title": "A tool that turns videos into stylized 3D depth scans",
   "url": "https://amirmushich.com/lab/trace/",
+  "preview": "https://amirmushich.com/assets/img/lab/trace-og.jpg",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -772,6 +788,7 @@
   "id": "joka-qiaomu-ai",
   "title": "A promo video for the Joka poster tool",
   "url": "https://joka.qiaomu.ai/",
+  "preview": "https://joka.qiaomu.ai/assets/social-card.png",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -809,6 +826,7 @@
   "id": "manuxr-vercel-app",
   "title": "A whole video edit from one prompt",
   "url": "https://manuxr.vercel.app/",
+  "preview": "https://manuela-x-resources.vercel.app/avatar.jpg",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -847,6 +865,7 @@
   "id": "nodeloc-com",
   "title": "SVG and 3D code tests that ran first time",
   "url": "https://www.nodeloc.com/",
+  "preview": "https://www.nodeloc.com/static/icon.png",
   "kind": "visuals",
   "website": false,
   "made_with": [
@@ -883,6 +902,7 @@
   "id": "afterlight-piscine-des-ormes-openai-chatgpt-site",
   "title": "A demo the author praises",
   "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+  "preview": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/iris/afterlight.jpg",
   "kind": "more",
   "website": true,
   "made_with": [
@@ -901,6 +921,7 @@
   "id": "toys-jamesomalley-co-uk-conwayhall3d",
   "title": "A 3D demo from an hour on extra-high",
   "url": "https://toys.jamesomalley.co.uk/conwayhall3d/",
+  "preview": "https://toys.jamesomalley.co.uk/conwayhall3d/poster.jpg",
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -919,6 +940,7 @@
   "id": "typed-page",
   "title": "Holiday upgrades to a typewriter writing app",
   "url": "https://typed.page/",
+  "preview": "https://typed.page/og.jpg",
   "kind": "ui",
   "website": true,
   "made_with": [
@@ -974,6 +996,7 @@
   "id": "bibleprove-com-ark-tour",
   "title": "Noah's Ark built as a 3D scene",
   "url": "https://bibleprove.com/ark-tour/?lang=en&v=5",
+  "preview": "https://bibleprove.com/ark-tour/noahs-ark-storm-v1.jpg",
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -1028,6 +1051,7 @@
   "id": "youtubetoguitartabs-com",
   "title": "A decision model for guitar tab transcription",
   "url": "https://youtubetoguitartabs.com/",
+  "preview": "https://youtubetoguitartabs.com/share/home.jpg?v=3",
   "kind": "engineering",
   "website": true,
   "made_with": [
@@ -1046,6 +1070,7 @@
   "id": "soko-banteg-xyz",
   "title": "An agent solving all 66 Sokoban rooms",
   "url": "https://soko.banteg.xyz/",
+  "preview": "https://soko.banteg.xyz/cover.png",
   "kind": "agents",
   "website": true,
   "made_with": [
@@ -1064,6 +1089,7 @@
   "id": "cloud-swords-everminddevtool-chatgpt-site",
   "title": "A Mortal Cultivation style piece tied to memory",
   "url": "https://cloud-swords.everminddevtool.chatgpt.site/",
+  "preview": "https://cloud-swords.everminddevtool.chatgpt.site/cover.jpg",
   "kind": "more",
   "website": true,
   "made_with": [
@@ -1118,6 +1144,7 @@
   "id": "programe-ai",
   "title": "A trailer made from a landing page redesign",
   "url": "https://programe.ai/",
+  "preview": "https://programe.ai/og/site",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1136,6 +1163,7 @@
   "id": "capy-ai-open-source",
   "title": "An introduction video for Capy",
   "url": "https://capy.ai/open-source",
+  "preview": "https://capy.ai/_marketing/opengraph-image.png",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1154,6 +1182,7 @@
   "id": "threejseval-com-vote",
   "title": "Eiffel Tower in Three.js: four models compared",
   "url": "https://threejseval.com/vote",
+  "preview": "https://threejseval.com/og.jpg",
   "kind": "compare",
   "website": false,
   "made_with": [
@@ -1172,6 +1201,7 @@
   "id": "threejseval-com-models",
   "title": "Eiffel Tower in Three.js: four models compared",
   "url": "https://threejseval.com/models?m=gpt-6.3-astra",
+  "preview": "https://threejseval.com/og.jpg",
   "kind": "compare",
   "website": true,
   "made_with": [
@@ -1190,6 +1220,7 @@
   "id": "patch-gg-blendi-hydro",
   "title": "An open-source water simulation",
   "url": "https://patch.gg/blendi/hydro",
+  "preview": "https://patch.gg/api/cards/block/blendi/hydro?v=7392ac47d0dee20b",
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -1225,6 +1256,8 @@
   "id": "patch-gg-rehan-starfall-vale",
   "title": "A one-shot demo with a playable link",
   "url": "https://patch.gg/rehan/starfall-vale",
+  "preview": "https://patch.gg/api/cards/block/rehan/starfall-vale?v=a2efeb78bed5126e",
+  "games": true,
   "kind": "more",
   "website": false,
   "made_with": [
@@ -1261,6 +1294,7 @@
   "id": "supernatural-ft-vercel-app-dandelion-fireworks",
   "title": "Dandelion fluff as fireworks",
   "url": "https://supernatural-ft.vercel.app/dandelion-fireworks/",
+  "preview": "https://supernatural-ft.vercel.app/dandelion-fireworks/og.jpg",
   "kind": "visuals",
   "website": true,
   "made_with": [
@@ -1354,6 +1388,7 @@
   "id": "cute-finiyang-com-mochi-cat",
   "title": "Three demos against Gemini 4 Neon, posted before release",
   "url": "https://cute.finiyang.com/#mochi-cat",
+  "preview": "https://cute.finiyang.com/thumbs/mochi-cat-astra.jpg",
   "kind": "compare",
   "website": false,
   "made_with": [
@@ -1390,6 +1425,7 @@
   "id": "dinggao-design",
   "title": "A 25-second clip from a single sentence",
   "url": "https://dinggao.design/",
+  "preview": "https://dinggao.design/og-light.png",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1408,6 +1444,7 @@
   "id": "covelet-oooo-so",
   "title": "A Three.js remake of the game Sandcastle, plus its launch vi",
   "url": "https://covelet.oooo.so/",
+  "games": true,
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -1426,6 +1463,7 @@
   "id": "t-me-te-fx2jm5efcxwep",
   "title": "Video editing compared: Astra, GPT-6.2 and Opus 5.5",
   "url": "https://t.me/+Te_FX2jm5EfcxwEp",
+  "preview": "https://cdn4.telesco.pe/file/iKxltU4TtyQoGCSoyB7voA9k8GYf1ShWz7CXFx56zDWpTBng5FlxGDLsyyrb-OrRpM5LZyZ8m6v10K5TLzHaqzlx6ZA-ProncDVJ42_A-A-JEd_tqssrW9spP6P9M9ulpF64lNNggp0UotlbanGNASsXJKuYeLjG0TtXq5kB550zJlLoY8ah9wEu8r8lkiKtIPG6SuW3fkTxKm_X2LtnhAqOMG0cYGywZXn2JbhejceehYfeTyLs4k8BdtfHT4fb9lBEW73kaRItnL9NRuKKV1GUDRnKvYf3yp8KH-tYv6xaYrtbeQ25MzjYixyYXH0lK12NMHOMdaUVqKkhQmit_g.jpg",
   "kind": "compare",
   "website": false,
   "made_with": [
@@ -1444,6 +1482,7 @@
   "id": "motion-so",
   "title": "Video editing compared: Astra, GPT-6.2 and Opus 5.5",
   "url": "https://motion.so/",
+  "preview": "https://motion.so/_motion-site/brand/motion-link-preview-c57cd1c70655.gif",
   "kind": "compare",
   "website": true,
   "made_with": [
@@ -1462,6 +1501,7 @@
   "id": "natamai-com-guitar",
   "title": "A simulated Beat It solo in the browser",
   "url": "https://natamai.com/guitar/",
+  "preview": "https://natamai.com/guitar/beat-it/share.jpg?v=e08b6718001d5cbd",
   "kind": "more",
   "website": true,
   "made_with": [
@@ -1480,6 +1520,7 @@
   "id": "brusharena-art",
   "title": "Three models on the same prompts",
   "url": "https://brusharena.art/",
+  "preview": "https://brusharena.art/og.jpg",
   "kind": "compare",
   "website": true,
   "made_with": [
@@ -1498,6 +1539,7 @@
   "id": "aria-orchestra-carolmonroe-chatgpt-site",
   "title": "A project built overnight in Codex",
   "url": "https://aria-orchestra.carolmonroe.chatgpt.site/",
+  "preview": "https://aria-orchestra.carolmonroe.chatgpt.site/aria-concert.jpg",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1572,6 +1614,7 @@
   "id": "mossmere-netlify-app",
   "title": "An interactive 3D village in pure code",
   "url": "https://mossmere.netlify.app/",
+  "games": true,
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -1626,6 +1669,7 @@
   "id": "topview-ai-canvas-1ad3404291774fe7acd684a75354e808",
   "title": "A video made automatically with the Topview plugin",
   "url": "https://www.topview.ai/canvas/1ad3404291774fe7acd684a75354e808",
+  "preview": "https://canvas-next.topviewai.app/og/canvas-share.png",
   "kind": "av",
   "website": false,
   "made_with": [
@@ -1683,6 +1727,7 @@
   "id": "supply-madebyoversight-com-sections",
   "title": "Interactive website ideas turned into a demo",
   "url": "https://supply.madebyoversight.com/sections",
+  "preview": "https://supply.madebyoversight.com/sections/opengraph-image.jpg?opengraph-image.1qa1dcoj-gt-d.jpg",
   "kind": "ui",
   "website": true,
   "made_with": [
@@ -1701,6 +1746,7 @@
   "id": "ihateprinters-lol",
   "title": "A demo link shared at launch",
   "url": "https://ihateprinters.lol/",
+  "preview": "https://ihateprinters.lol/social.png",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1757,6 +1803,7 @@
   "id": "urologywatch-com-claim",
   "title": "The Urinary Journey, a drop of water's path",
   "url": "https://www.urologywatch.com/claim",
+  "preview": "https://www.urologywatch.com/fcui/img/finder-og.jpg?v=1",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1794,6 +1841,7 @@
   "id": "kathgarh-vercel-app",
   "title": "A 3D tour of a proposed farmhouse from 2D plans",
   "url": "https://kathgarh.vercel.app/",
+  "preview": "https://kathgarh.vercel.app/og.jpg",
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -1812,6 +1860,7 @@
   "id": "spacedesign-art",
   "title": "A promo video for a front-end project",
   "url": "https://spacedesign.art/",
+  "preview": "https://spacedesign.art/assets/og-cover.png?v=20261211",
   "kind": "av",
   "website": true,
   "made_with": [
@@ -1920,6 +1969,7 @@
   "id": "forgeax-github-io",
   "title": "An EVA-01 built from 908 procedural parts",
   "url": "https://forgeax.github.io/",
+  "preview": "https://forgeax.github.io/logo.svg?v=7",
   "kind": "3d",
   "website": false,
   "made_with": [
@@ -1938,6 +1988,7 @@
   "id": "ceddc-ch",
   "title": "A portfolio website updated with WebGL",
   "url": "https://ceddc.ch/",
+  "preview": "https://ceddc.ch/images/cedric-fuji.jpg",
   "kind": "ui",
   "website": true,
   "made_with": [
