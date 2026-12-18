@@ -117,6 +117,7 @@ export function page(sites: Site[], c: Catalog): string {
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script src="/app.js" defer></script>
+<script defer data-domain="websites.flisk.si" src="https://flisk.sh/a.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to the list</a>
