@@ -117,6 +117,7 @@ export function page(sites: Site[], c: Catalog): string {
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script src="/app.js" defer></script>
+<script defer data-domain="websites.flisk.si" src="https://flisk.sh/a.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to the list</a>
@@ -217,7 +218,6 @@ export function build(out = root + "dist/"): void {
     out + "llms.txt",
     `# Websites\n\n> ${sites.length} live sites made with AI models, each with its author's post, views and likes.\n\n- Data as JSON: ${SITE_URL}/sites.json\n- Source list: ${catalog.sources[0].url} (${catalog.sources[0].licence})\n`,
   );
-  writeFileSync(out + "CNAME", "websites.flisk.si\n");
   console.log(`built ${sites.length} sites into ${out}`);
 }
 

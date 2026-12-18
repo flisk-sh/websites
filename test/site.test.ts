@@ -81,9 +81,17 @@ test("build writes the site and an open copy of the data", () => {
     const data = JSON.parse(readFileSync(out + "sites.json", "utf8"));
     expect(data.sites.length).toBe(sites.length);
     expect(data.models[0].name).toBe("GPT-6.3 Astra");
-    expect(readFileSync(out + "CNAME", "utf8").trim()).toBe("websites.flisk.si");
+    expect(readFileSync(out + "robots.txt", "utf8")).toContain("https://websites.flisk.si/sitemap.xml");
     expect(readFileSync(out + "app.js", "utf8")).toContain("MAX_PICKS");
   } finally {
     rmSync(out, { recursive: true, force: true });
   }
+});
+
+describe("analytics", () => {
+  test("the list and the 404 page load the Flisk Analytics tracker for websites.flisk.si", () => {
+    const tag = '<script defer data-domain="websites.flisk.si" src="https://flisk.sh/a.js"></script>';
+    expect(page(sites, catalog)).toContain(tag);
+    expect(readFileSync(new URL("../src/404.html", import.meta.url), "utf8")).toContain(tag);
+  });
 });

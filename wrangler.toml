@@ -1,0 +1,10 @@
+# websites.flisk.si. Deploy: bun scripts/build.ts && bunx wrangler@4 deploy
+# Static files only, so a visit costs no Worker requests on the free plan.
+# The custom domain needs no DNS record of its own; Cloudflare creates it.
+name = "flisk-websites-site"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "websites.flisk.si", custom_domain = true }]
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"

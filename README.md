@@ -32,7 +32,13 @@ bun test
 bun scripts/build.ts   # writes dist/
 ```
 
-Pushing to `main` tests, builds and publishes the site on GitHub Pages.
+The site is static files on Cloudflare (free plan, no Worker code). To publish:
+
+```bash
+bun scripts/build.ts && bunx wrangler@4 deploy
+```
+
+CI runs the tests and the build on every push and pull request.
 
 ## Licence
 
