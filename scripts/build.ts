@@ -11,6 +11,10 @@ export type Site = {
   id: string;
   title: string;
   url: string;
+  // The site's own share picture (og:image), loaded from its site and never copied.
+  preview?: string;
+  // Listed on games.flisk.si as /play/<id>.
+  games?: boolean;
   kind: string;
   website: boolean;
   made_with: string[];
@@ -31,6 +35,7 @@ type Catalog = {
 
 const root = new URL("..", import.meta.url).pathname;
 export const SITE_URL = "https://websites.flisk.si";
+export const GAMES_URL = "https://games.flisk.si";
 
 export function load(): { sites: Site[]; catalog: Catalog } {
   return {
@@ -60,7 +65,7 @@ function row(s: Site, c: Catalog): string {
   const models = s.made_with.map((m) => c.models.find((x) => x.id === m)?.name ?? m).join(", ");
   return `
 <tr id="${esc(s.id)}" data-kind="${esc(s.kind)}" data-site="${s.website ? 1 : 0}" data-made="${esc(s.made_with.join(" "))}" data-views="${s.views ?? 0}" data-likes="${s.likes ?? 0}" data-date="${esc(s.posted)}">
-  <td class="c-site"><a class="t" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a><span class="host">${esc(host(s.url))}</span><span class="what">${esc(s.what)}</span></td>
+  <td class="c-site">${s.preview ? `<a class="prev" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${esc(s.preview)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="128" height="72"></a>` : ""}<a class="t" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a><span class="host">${esc(host(s.url))}</span><span class="what">${esc(s.what)}</span>${s.games ? `<a class="play" href="${GAMES_URL}/play/${esc(s.id)}" target="_blank" rel="noopener" data-flisk-event="play_on_games">▶ Play on games.flisk.si</a>` : ""}</td>
   <td class="c-kind"><span>${esc(kind)}</span>${s.website ? '<span class="tag">Website</span>' : ""}</td>
   <td class="c-made">${esc(models)}</td>
   <td class="c-by"><a href="${esc(s.post)}" target="_blank" rel="noopener noreferrer" title="The post on X">${esc(s.author)}</a></td>
