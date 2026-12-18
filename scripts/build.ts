@@ -64,11 +64,20 @@ export const day = (iso: string) => `${MONTHS[Number(iso.slice(5, 7)) - 1]} ${Nu
 export const host = (url: string) => new URL(url).host.replace(/^www\./, "");
 
 function row(s: Site, c: Catalog): string {
+  // A game listed on games.flisk.si is opened there, never on its own site: the title, the picture and a
+  // click anywhere on the row all go to its games.flisk.si page. games.flisk.si keeps the referrer.
+  const open = s.games ? `${GAMES_URL}/play/${s.id}` : s.url;
+  const rel = s.games ? "noopener" : "noopener noreferrer";
+  const prev = `<a class="prev" href="${esc(open)}" target="_blank" rel="${rel}" tabindex="-1" aria-hidden="true">${
+    s.preview
+      ? `<img src="${esc(s.preview)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="128" height="72">`
+      : `<span class="blank">${esc(s.title)}</span>`
+  }</a>`;
   const kind = c.kinds.find((k) => k.id === s.kind)?.name ?? s.kind;
   const models = s.made_with.map((m) => c.models.find((x) => x.id === m)?.name ?? m).join(", ");
   return `
 <tr id="${esc(s.id)}" data-kind="${esc(s.kind)}" data-site="${s.website ? 1 : 0}" data-mobile="${s.mobile === false ? 0 : 1}" data-made="${esc(s.made_with.join(" "))}" data-views="${s.views ?? 0}" data-likes="${s.likes ?? 0}" data-date="${esc(s.posted)}">
-  <td class="c-site">${s.preview ? `<a class="prev" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${esc(s.preview)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="128" height="72"></a>` : `<a class="prev" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><span class="blank">${esc(s.title)}</span></a>`}<a class="t" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a><span class="host">${esc(host(s.url))}</span><span class="what">${esc(s.what)}</span>${s.games ? `<a class="play" href="${GAMES_URL}/play/${esc(s.id)}" target="_blank" rel="noopener" data-flisk-event="play_on_games">▶ Play on games.flisk.si</a>` : ""}</td>
+  <td class="c-site">${prev}<a class="t" href="${esc(open)}" target="_blank" rel="${rel}">${esc(s.title)}</a><span class="host">${esc(host(s.url))}</span><span class="what">${esc(s.what)}</span>${s.games ? `<a class="play" href="${GAMES_URL}/play/${esc(s.id)}" target="_blank" rel="noopener" data-flisk-event="play_on_games">▶ Play on games.flisk.si</a>` : ""}</td>
   <td class="c-kind"><span>${esc(kind)}</span>${s.website ? '<span class="tag">Website</span>' : ""}${s.mobile === false ? '<span class="tag" title="Needs a keyboard or a mouse">Desktop only</span>' : ""}</td>
   <td class="c-made">${esc(models)}</td>
   <td class="c-by"><a href="${esc(s.post)}" target="_blank" rel="noopener noreferrer" title="The post on X">${esc(s.author)}</a></td>
