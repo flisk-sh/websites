@@ -161,3 +161,10 @@ test("every site has a preview: its own picture, or a title card like games.flis
     else expect(row).not.toContain('class="blank"');
   }
 });
+
+test("a click anywhere on a row opens the site, and the other links stay on top", () => {
+  const css = readFileSync(new URL("../src/style.css", import.meta.url), "utf8");
+  expect(css).toContain(".cat tbody tr { position: relative; cursor: pointer; }");
+  expect(css).toContain('.c-site .t::after { content: ""; position: absolute; inset: 0; }');
+  expect(css).toContain(".c-site .prev, .c-site .play, .c-by a, .pick { position: relative; z-index: 1; }");
+});
