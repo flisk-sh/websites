@@ -2,7 +2,7 @@
 
 A list of live sites made with AI models, at [websites.flisk.si](https://websites.flisk.si). Each site links the post where its author says which model built it, with the views and likes that post got.
 
-It starts with the 108 live links people posted for OpenAI GPT-6.3 Astra. Filter by model, by kind or to real websites only, search, sort, and pick up to four sites to compare side by side. A filtered view is a link you can share, for example `?made=gpt-6.3-astra&websites=1`.
+It starts with the 108 live links people posted for OpenAI GPT-6.3 Astra. Filter by model, by kind, by device or to real websites only, search, sort, and pick up to four sites to compare side by side. A filtered view is a link you can share, for example `?made=gpt-6.3-astra&websites=1`.
 
 It is made like [cmd.flisk.si](https://cmd.flisk.si): one table, one toolbar, light and dark, and a card per site on a phone.
 
@@ -10,7 +10,7 @@ It is made like [cmd.flisk.si](https://cmd.flisk.si): one table, one toolbar, li
 
 | File | What it holds |
 | --- | --- |
-| `data/sites.json` | One object per site: `id`, `title`, `url`, `kind`, `website`, `made_with`, `author`, `post`, `posted`, `views`, `likes`, `what`, `source` |
+| `data/sites.json` | One object per site: `id`, `title`, `url`, `kind`, `website`, `made_with`, `author`, `post`, `posted`, `views`, `likes`, `what`, `source`, and `mobile` (works on a phone or tablet; left out when not known) |
 | `data/catalog.json` | The models, the kinds and the source lists, with their licences |
 
 The links, views and likes come from [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) (CC0). Views and likes were read from X on 2026-12-14. Cover pictures are not copied: they belong to the people who posted them.
@@ -20,6 +20,15 @@ To refresh the list from a new export:
 ```bash
 bun scripts/import-flowith.ts path/to/astra-sites.json
 ```
+
+The device filter starts on the visitor's device: a phone or tablet shows only the sites that work there, and `?device=desktop`, `?device=mobile` or `?device=any` in a link overrides it. Which sites work on a phone comes from a check of each site's code, not a test on a phone:
+
+```bash
+bun scripts/check-mobile.ts          # sites with no answer yet
+bun scripts/check-mobile.ts --all    # every site again
+```
+
+It marks a game or 3D scene desktop only when it reads the keyboard and has no touch controls. If it guesses wrong, set `mobile` by hand and add `"mobile_by_hand": true`, and the check leaves that site alone.
 
 To add a site by hand, add an object to `data/sites.json` with a link to the post where the author names the model.
 
