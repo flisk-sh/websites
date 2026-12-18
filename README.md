@@ -10,7 +10,7 @@ It is made like [cmd.flisk.si](https://cmd.flisk.si): one table, one toolbar, li
 
 | File | What it holds |
 | --- | --- |
-| `data/sites.json` | One object per site: `id`, `title`, `url`, `kind`, `website`, `made_with`, `author`, `post`, `posted`, `views`, `likes`, `what`, `source`, and `mobile` (works on a phone or tablet; left out when not known) |
+| `data/sites.json` | One object per site: `id`, `title`, `url`, `kind`, `website`, `made_with`, `author`, `post`, `posted`, `views`, `likes`, `what`, `source`; optional `preview` (the site's own `og:image`, loaded from its site, never copied) and `games` (listed on [games.flisk.si](https://games.flisk.si) as `/play/<id>`), and `mobile` (works on a phone or tablet; left out when not known) |
 | `data/catalog.json` | The models, the kinds and the source lists, with their licences |
 
 The links, views and likes come from [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) (CC0). Views and likes were read from X on 2026-12-14. Cover pictures are not copied: they belong to the people who posted them.

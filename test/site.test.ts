@@ -61,7 +61,11 @@ describe("page", () => {
   test("links to other people's sites open safely", () => {
     const outside = html.match(/<a [^>]*target="_blank"[^>]*>/g) ?? [];
     expect(outside.length).toBeGreaterThanOrEqual(sites.length * 2);
-    for (const a of outside) expect(a).toContain('rel="noopener noreferrer"');
+    for (const a of outside) {
+      // Our own games.flisk.si keeps the referrer, so its analytics can see visits came from here.
+      if (a.includes('href="https://games.flisk.si/')) expect(a).toContain('rel="noopener"');
+      else expect(a).toContain('rel="noopener noreferrer"');
+    }
   });
 
   test("it loads the shared Flisk bar and footer", () => {
@@ -93,6 +97,26 @@ describe("analytics", () => {
     const tag = '<script defer data-domain="websites.flisk.si" src="https://flisk.sh/a.js"></script>';
     expect(page(sites, catalog)).toContain(tag);
     expect(readFileSync(new URL("../src/404.html", import.meta.url), "utf8")).toContain(tag);
+  });
+});
+
+describe("previews and games.flisk.si", () => {
+  test("a preview is the site's own https picture, and every game is on games.flisk.si", () => {
+    for (const s of sites) {
+      if (s.preview !== undefined) expect(new URL(s.preview).protocol).toBe("https:");
+      if (s.kind === "games") expect(s.games).toBe(true);
+    }
+  });
+
+  test("a game row shows its preview and a counted Play on games.flisk.si button", () => {
+    const html = page(sites, catalog);
+    const g = sites.find((s) => s.games && s.preview)!;
+    expect(html).toContain(`referrerpolicy="no-referrer"`);
+    expect(html).toContain(`src="${esc(g.preview!)}"`);
+    expect(html).toContain(`href="https://games.flisk.si/play/${g.id}" target="_blank" rel="noopener" data-flisk-event="play_on_games">▶ Play on games.flisk.si</a>`);
+    const other = sites.find((s) => !s.games)!;
+    const row = html.slice(html.indexOf(`<tr id="${other.id}"`), html.indexOf("</tr>", html.indexOf(`<tr id="${other.id}"`)));
+    expect(row).not.toContain("games.flisk.si/play");
   });
 });
 
