@@ -234,7 +234,7 @@
     line("Posted", function (s) { return el("td", null, s.posted); });
     line("What it is", function (s) { return el("td", { class: "muted" }, s.what); });
     line("", function (s) {
-      var td = el("td"), a = link(s.url, "Open site");
+      var td = el("td"), a = s.games ? link("https://games.flisk.si/play/" + encodeURIComponent(s.id), "Play on games.flisk.si") : link(s.url, "Open site");
       a.className = "btn";
       a.style.textDecoration = "none";
       a.style.display = "inline-block";

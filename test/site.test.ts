@@ -49,7 +49,8 @@ describe("page", () => {
   test("every site is in the HTML, so the list works without JavaScript", () => {
     for (const s of sites) {
       expect(html).toContain(`id="${esc(s.id)}"`);
-      expect(html).toContain(`href="${esc(s.url)}"`);
+      // A game opens on games.flisk.si, every other site on its own address.
+      expect(html).toContain(s.games ? `href="https://games.flisk.si/play/${s.id}"` : `href="${esc(s.url)}"`);
     }
   });
 
@@ -167,4 +168,16 @@ test("a click anywhere on a row opens the site, and the other links stay on top"
   expect(css).toContain(".cat tbody tr { position: relative; cursor: pointer; }");
   expect(css).toContain('.c-site .t::after { content: ""; position: absolute; inset: 0; }');
   expect(css).toContain(".c-site .prev, .c-site .play, .c-by a, .pick { position: relative; z-index: 1; }");
+});
+
+test("a game on games.flisk.si never links to its own site: title, picture and row all open games.flisk.si", () => {
+  const html = page(sites, catalog);
+  for (const s of sites.filter((x) => x.games)) {
+    const row = html.match(new RegExp(`<tr id="${esc(s.id)}"[\\s\\S]*?</tr>`))![0];
+    expect(row).not.toContain(`href="${esc(s.url)}"`);
+    expect(row).toContain(`<a class="t" href="https://games.flisk.si/play/${s.id}" target="_blank" rel="noopener">`);
+    expect(row).toContain(`<a class="prev" href="https://games.flisk.si/play/${s.id}"`);
+  }
+  const other = sites.find((x) => !x.games)!;
+  expect(html).toContain(`<a class="t" href="${esc(other.url)}" target="_blank" rel="noopener noreferrer">`);
 });
