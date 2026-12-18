@@ -152,11 +152,12 @@ describe("device filter", () => {
   });
 });
 
-test("a game with no picture of its own gets a title card, like games.flisk.si", () => {
+test("every site has a preview: its own picture, or a title card like games.flisk.si", () => {
   const html = page(sites, catalog);
-  const g = sites.find((s) => s.kind === "games" && !s.preview)!;
-  const row = html.match(new RegExp(`<tr id="${esc(g.id)}"[\\s\\S]*?</tr>`))![0];
-  expect(row).toContain(`<span class="blank">${esc(g.title)}</span>`);
-  const other = sites.find((s) => s.kind !== "games" && !s.preview);
-  if (other) expect(html.match(new RegExp(`<tr id="${esc(other.id)}"[\\s\\S]*?</tr>`))![0]).not.toContain('class="blank"');
+  for (const s of sites) {
+    const row = html.match(new RegExp(`<tr id="${esc(s.id)}"[\\s\\S]*?</tr>`))![0];
+    expect(row).toContain('class="prev"');
+    if (!s.preview) expect(row).toContain(`<span class="blank">${esc(s.title)}</span>`);
+    else expect(row).not.toContain('class="blank"');
+  }
 });
