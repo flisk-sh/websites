@@ -151,3 +151,12 @@ describe("device filter", () => {
     expect(judge("", [], "games")).toBe(null);
   });
 });
+
+test("a game with no picture of its own gets a title card, like games.flisk.si", () => {
+  const html = page(sites, catalog);
+  const g = sites.find((s) => s.kind === "games" && !s.preview)!;
+  const row = html.match(new RegExp(`<tr id="${esc(g.id)}"[\\s\\S]*?</tr>`))![0];
+  expect(row).toContain(`<span class="blank">${esc(g.title)}</span>`);
+  const other = sites.find((s) => s.kind !== "games" && !s.preview);
+  if (other) expect(html.match(new RegExp(`<tr id="${esc(other.id)}"[\\s\\S]*?</tr>`))![0]).not.toContain('class="blank"');
+});
