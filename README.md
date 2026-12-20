@@ -41,11 +41,7 @@ bun test
 bun scripts/build.ts   # writes dist/
 ```
 
-The site is static files on Cloudflare (free plan, no Worker code). To publish:
-
-```bash
-bun scripts/build.ts && bunx wrangler@4 deploy
-```
+The site is static files on Cloudflare (free plan, no Worker code). A merge to `main` publishes it by itself: [`deploy.yml`](.github/workflows/deploy.yml) runs the tests, builds, deploys, checks the live page and rolls back if it broke. The Cloudflare token comes from [flisk-sh/secrets](https://github.com/flisk-sh/secrets); nobody copies one.
 
 CI runs the tests and the build on every push and pull request.
 
