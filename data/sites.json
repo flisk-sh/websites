@@ -526,6 +526,63 @@
   "mobile": false
  },
  {
+  "id": "ask-and-train-the-answering-machine-netlify-app",
+  "title": "A language model made of brass gears you can run",
+  "url": "https://ask-and-train-the-answering-machine.netlify.app/",
+  "preview": "https://ask-and-train-the-answering-machine.netlify.app/og.jpg",
+  "kind": "3d",
+  "website": true,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@emollick",
+  "post": "https://x.com/emollick/status/2135097816351699390",
+  "posted": "2026-12-21",
+  "views": 51007,
+  "likes": 670,
+  "what": "A small language model built as a 3D machine of gears, pulleys and string. Ask it a question and watch each word come out.",
+  "source": "x",
+  "mobile": true,
+  "mobile_by_hand": true
+ },
+ {
+  "id": "jagged-frontier-map-netlify-app",
+  "title": "The jagged frontier, a map of what AI can do at work",
+  "url": "https://jagged-frontier-map.netlify.app/",
+  "preview": "https://jagged-frontier-map.netlify.app/card.jpg",
+  "kind": "visuals",
+  "website": true,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@emollick",
+  "post": "https://x.com/emollick/status/2135097816351699390",
+  "posted": "2026-12-21",
+  "views": 51007,
+  "likes": 670,
+  "what": "An interactive map of the tasks that make up American jobs, with how much of each AI could finish. Made by Opus 5.6, as the author describes it.",
+  "source": "x",
+  "mobile": true
+ },
+ {
+  "id": "jockey-builds-the-horse-netlify-app",
+  "title": "The Jockey Builds the Horse, a paper written overnight",
+  "url": "https://jockey-builds-the-horse.netlify.app/",
+  "kind": "more",
+  "website": true,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@emollick",
+  "post": "https://x.com/emollick/status/2135097816351699390",
+  "posted": "2026-12-21",
+  "views": 51007,
+  "likes": 670,
+  "what": "A working paper on founders and businesses, from UK company records. The author says Opus 5.6 found the data, ran the analysis and wrote it.",
+  "source": "x",
+  "mobile": true
+ },
+ {
   "id": "lessons-sh",
   "title": "A short video built with GPT Image",
   "url": "https://lessons.sh/",
@@ -561,6 +618,25 @@
   "what": "A 54-second 3D piece using Blender and Three.js; the author says one prompt and about 8 hours, with a demo link.",
   "source": "flowith",
   "mobile": false
+ },
+ {
+  "id": "ruhrside-com",
+  "title": "Ruhrside, an open world of the author's hometown",
+  "url": "https://ruhrside.com",
+  "preview": "https://ruhrside.com/img/share.jpg",
+  "games": true,
+  "kind": "games",
+  "website": true,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@felixrieseberg",
+  "post": "https://x.com/felixrieseberg/status/2135104418165211159",
+  "posted": "2026-12-21",
+  "views": 40812,
+  "likes": 870,
+  "what": "An open-world browser game: walk, drive, sail and fly through Mülheim an der Ruhr, rebuilt from open map data. The author says they built it with Opus 5.6.",
+  "source": "x"
  },
  {
   "id": "suno-com-playlist-b5adcaec-2cb5-4c26-93f3-adb91037bc95",
@@ -862,6 +938,24 @@
   "mobile": true
  },
  {
+  "id": "claude-ai-artifact-rcbnu7bwzvefy3dleryxsz",
+  "title": "Snowbody, a snowboarding game you play with your body",
+  "url": "https://claude.ai/artifact/RcbnU7bwzvEfy3DLerYxSz?sk=kQ7u0Ou0XD5TywQZg23w_A",
+  "games": true,
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@maxleiter",
+  "post": "https://x.com/maxleiter/status/2135110195638628677",
+  "posted": "2026-12-21",
+  "views": 11186,
+  "likes": 233,
+  "what": "A snowboarding game in a Claude artifact that uses the camera: stand sideways and lean to steer, or click to play.",
+  "source": "x"
+ },
+ {
   "id": "nodeloc-com",
   "title": "SVG and 3D code tests that ran first time",
   "url": "https://www.nodeloc.com/",
@@ -899,6 +993,26 @@
   "mobile": true
  },
  {
+  "id": "play-times-table-netlify-app",
+  "title": "Times Table, a game where you change the year and genre",
+  "url": "https://play-times-table.netlify.app/",
+  "preview": "https://play-times-table.netlify.app/card.jpg",
+  "games": true,
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@emollick",
+  "post": "https://x.com/emollick/status/2135099327836024869",
+  "posted": "2026-12-21",
+  "views": 10950,
+  "likes": 82,
+  "what": "Switch the year and the genre while you play, and the rules change too. The author says Opus 5.6 built it in about three and a half hours, then a few more prompts.",
+  "source": "x",
+  "mobile": true
+ },
+ {
   "id": "afterlight-piscine-des-ormes-openai-chatgpt-site",
   "title": "A demo the author praises",
   "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
@@ -916,6 +1030,25 @@
   "what": "A 56-second demo with a link; the post only says the model did well on it and does not say what it is.",
   "source": "flowith",
   "mobile": true
+ },
+ {
+  "id": "rezait00-github-io-agent-demos-prompts-standing-rain-generations-opus-5-6-claude",
+  "title": "Standing Rain, a first-person shooter made in 48 minutes",
+  "url": "https://rezait00.github.io/agent-demos/prompts/standing-rain/generations/opus-5.6-claude-code-team/standing-rain.html",
+  "games": true,
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@RezAIT00",
+  "post": "https://x.com/RezAIT00/status/2135112945306857615",
+  "posted": "2026-12-21",
+  "views": 9990,
+  "likes": 163,
+  "what": "An FPS the author says three Opus 5.6 subagents made in 48 minutes. The prompt and source are in the author's repo.",
+  "source": "x",
+  "mobile": false
  },
  {
   "id": "toys-jamesomalley-co-uk-conwayhall3d",
@@ -1948,6 +2081,23 @@
   "mobile": false
  },
  {
+  "id": "claude-ai-artifact-uqusaqqgizgncgcf52y9gn",
+  "title": "Yosemite's Tunnel View at any minute of any year",
+  "url": "https://claude.ai/artifact/UquSAQqgiZgncgCf52y9gn",
+  "kind": "visuals",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@martinamps",
+  "post": "https://x.com/martinamps/status/2135112393177075749",
+  "posted": "2026-12-21",
+  "views": 715,
+  "likes": 14,
+  "what": "El Capitan, Half Dome and Bridalveil Fall, lit by where the sun, moon and stars are at the time you pick.",
+  "source": "x"
+ },
+ {
   "id": "que-pareja-padel-juanjosc-chatgpt-site",
   "title": "A padel-themed demo",
   "url": "https://que-pareja-padel.juanjosc.chatgpt.site/",
@@ -2021,5 +2171,110 @@
   "what": "A simple card game in which the card you play becomes the next bounty target, with a music video the author also had Astra make. A demo link is included.",
   "source": "flowith",
   "mobile": true
+ },
+ {
+  "id": "claude-ai-artifact-8zw8arh2usnempsxdzmx1d",
+  "title": "Midnight Run, a holiday pinball game",
+  "url": "https://claude.ai/artifact/8ZW8aRH2usnEmPsXDzMx1d",
+  "games": true,
+  "kind": "games",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@tjake",
+  "post": "https://x.com/tjake/status/2135106048637939787",
+  "posted": "2026-12-21",
+  "views": 102,
+  "likes": 2,
+  "what": "A Christmas Eve pinball table with three balls and six jobs to finish before midnight. The author says Opus 5.6 made it in one shot.",
+  "source": "x"
+ },
+ {
+  "id": "kushagra-18-github-io-rm30-01",
+  "title": "A Richard Mille RM 30-01 watch built in code",
+  "url": "https://kushagra-18.github.io/rm30-01/",
+  "preview": "https://kushagra-18.github.io/rm30-01/preview.jpg",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@i_kushagra",
+  "post": "https://x.com/i_kushagra/status/2135123540127240512",
+  "posted": "2026-12-21",
+  "views": 28,
+  "likes": 1,
+  "what": "A 153-part watch in Three.js that you can turn over and take apart. The author says Opus 5.6 made it in one shot, with no 3D models.",
+  "source": "x",
+  "mobile": true
+ },
+ {
+  "id": "claude-ai-artifact-hddn2z292jn8glnbuzllru-three-gaussians",
+  "title": "A gallery of noise and uncertainty",
+  "url": "https://claude.ai/artifact/HdDn2Z292Jn8gLnBuZLLRu#three-gaussians",
+  "kind": "ui",
+  "website": true,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@BrainWizard2",
+  "post": "https://x.com/BrainWizard2/status/2135124396322836903",
+  "posted": "2026-12-21",
+  "views": 21,
+  "likes": 0,
+  "what": "A walk-through of randomness in exhibits, from dice to many dimensions. The author calls it experimental and does not vouch for its accuracy.",
+  "source": "x"
+ },
+ {
+  "id": "claude-ai-artifact-rflyhb6vwnpewajpdpggac",
+  "title": "Beşiktaş shore in Istanbul",
+  "url": "https://claude.ai/artifact/RfLYHB6vWNPewAjPDPGGaC",
+  "kind": "3d",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@ideolojikarsiti",
+  "post": "https://x.com/ideolojikarsiti/status/2135124809877213590",
+  "posted": "2026-12-21",
+  "views": 21,
+  "likes": 0,
+  "what": "A scene of the Beşiktaş waterfront at dusk, with ferries and Üsküdar across the water, to walk around.",
+  "source": "x"
+ },
+ {
+  "id": "claude-ai-artifact-nrsk34eg4z5znd1ebsflvn",
+  "title": "View Source, a short film that runs from its own code",
+  "url": "https://claude.ai/artifact/NRsK34Eg4z5zNd1eBSFLVN",
+  "kind": "av",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@pkom79",
+  "post": "https://x.com/pkom79/status/2135119704389738518",
+  "posted": "2026-12-21",
+  "views": 9,
+  "likes": 0,
+  "what": "A film that starts as a page of source code and performs it. No images, video, models, sound files or libraries, the author says.",
+  "source": "x"
+ },
+ {
+  "id": "claude-ai-artifact-47woqbkqwsy5jhvriihgjw-elias",
+  "title": "Snowflakes on the longest night",
+  "url": "https://claude.ai/artifact/47WoqBKqwSY5jhVRiihgJw#elias",
+  "kind": "visuals",
+  "website": false,
+  "made_with": [
+   "claude-opus-5-6"
+  ],
+  "author": "@elarbibenamar",
+  "post": "https://x.com/elarbibenamar/status/2135112763248664836",
+  "posted": "2026-12-21",
+  "views": 4,
+  "likes": 0,
+  "what": "Grow a snowflake by changing the air around it, under an aurora. The author says it took 8 minutes.",
+  "source": "x"
  }
 ]
