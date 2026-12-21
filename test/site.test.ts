@@ -59,6 +59,12 @@ describe("page", () => {
     expect(html).toMatch(new RegExp(`data-group="made" data-value="gpt-6.3-astra"[^>]*>OpenAI GPT-6.3 Astra <span class="n">${n}</span>`));
   });
 
+  test("there is a Made with filter for Anthropic Claude Opus 5.6, counting every Opus 5.6 site", () => {
+    const n = sites.filter((s) => s.made_with.includes("claude-opus-5-6")).length;
+    expect(n).toBeGreaterThan(0);
+    expect(html).toMatch(new RegExp(`data-group="made" data-value="claude-opus-5-6"[^>]*>Anthropic Claude Opus 5.6 <span class="n">${n}</span>`));
+  });
+
   test("links to other people's sites open safely", () => {
     const outside = html.match(/<a [^>]*target="_blank"[^>]*>/g) ?? [];
     expect(outside.length).toBeGreaterThanOrEqual(sites.length * 2);

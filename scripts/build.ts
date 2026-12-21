@@ -94,7 +94,8 @@ function chip(group: string, value: string, label: string, count: number, presse
 
 export function page(sites: Site[], c: Catalog): string {
   const src = c.sources[0];
-  const astra = c.models[0];
+  const [astra, opus] = c.models;
+  const found = c.sources[1];
   const kindChips = c.kinds
     .map((k) => ({ k, n: sites.filter((s) => s.kind === k.id).length }))
     .filter((x) => x.n > 0)
@@ -106,7 +107,7 @@ export function page(sites: Site[], c: Catalog): string {
   const nSites = sites.filter((s) => s.website).length;
   const nMobile = sites.filter((s) => s.mobile !== false).length;
   const title = "Websites: sites made with AI models, side by side";
-  const desc = `${sites.length} live sites people built with ${astra.maker} ${astra.name}. Filter by model, kind and device, and compare up to four.`;
+  const desc = `${sites.length} live sites people built with ${astra.maker} ${astra.name} and ${opus.maker} ${opus.name}. Filter by model, kind and device, and compare up to four.`;
 
   return `<!doctype html>
 <html lang="en">
@@ -192,8 +193,8 @@ export function page(sites: Site[], c: Catalog): string {
 
   <section class="about" id="about" aria-labelledby="about-h">
     <h2 id="about-h">About this list</h2>
-    <p>Each site comes from a post on X where its author says which model built it. We link the post next to every site, so you can check it. The list started with <a href="${esc(astra.page)}" rel="noopener">${esc(astra.maker)} ${esc(astra.name)}</a>, released on ${day(astra.released)}, 2026.</p>
-    <p>The links, views and likes come from <a href="${esc(src.url)}" rel="noopener">${esc(src.name)}</a> (${esc(src.licence)}). Views and likes were read from X on ${day(src.counts_read)}, so today's numbers are higher. Sites marked Website have their own pages with a menu, the rest are games, scenes and demos.</p>
+    <p>Each site comes from a post on X where its author says which model built it. We link the post next to every site, so you can check it. The list started with <a href="${esc(astra.page)}" rel="noopener">${esc(astra.maker)} ${esc(astra.name)}</a>, released on ${day(astra.released)}, 2026, and now also has <a href="${esc(opus.page)}" rel="noopener">${esc(opus.maker)} ${esc(opus.name)}</a>, released on ${day(opus.released)}.</p>
+    <p>For ${esc(astra.name)}, the links, views and likes come from <a href="${esc(src.url)}" rel="noopener">${esc(src.name)}</a> (${esc(src.licence)}). Views and likes were read from X on ${day(src.counts_read)}, so today's numbers are higher. For ${esc(opus.name)}, we searched X and read the numbers on ${day(found.counts_read)}, the day of its release. Sites marked Website have their own pages with a menu, the rest are games, scenes and demos.</p>
     <p>Missing a site, or one is gone? <a href="https://github.com/flisk-sh/websites/issues/new" rel="noopener">Tell us on GitHub</a>. The whole list is free to reuse as <a href="/sites.json">sites.json</a>.</p>
   </section>
 </main>
@@ -235,7 +236,7 @@ export function build(out = root + "dist/"): void {
   );
   writeFileSync(
     out + "llms.txt",
-    `# Websites\n\n> ${sites.length} live sites made with AI models, each with its author's post, views and likes.\n\n- Data as JSON: ${SITE_URL}/sites.json\n- Source list: ${catalog.sources[0].url} (${catalog.sources[0].licence})\n`,
+    `# Websites\n\n> ${sites.length} live sites made with AI models, each with its author's post, views and likes.\n\n- Data as JSON: ${SITE_URL}/sites.json\n- Source list: ${catalog.sources[0].url} (${catalog.sources[0].licence})\n- Claude Opus 5.6 sites come from posts on X, linked next to each site.\n`,
   );
   console.log(`built ${sites.length} sites into ${out}`);
 }

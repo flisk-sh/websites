@@ -6,6 +6,13 @@
       "maker": "OpenAI",
       "released": "2026-12-11",
       "page": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "maker": "Anthropic",
+      "released": "2026-12-21",
+      "page": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
   ],
   "kinds": [
@@ -27,6 +34,14 @@
       "licence": "CC0-1.0",
       "counts_read": "2026-12-14",
       "listed": "2026-12-18"
+    },
+    {
+      "id": "x",
+      "name": "Posts found by searching X",
+      "url": "https://x.com/search?q=%22Opus%205.6%22",
+      "licence": "CC0-1.0",
+      "counts_read": "2026-12-21",
+      "listed": "2026-12-21"
     }
   ]
 }
