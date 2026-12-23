@@ -187,3 +187,26 @@ test("a game on games.flisk.si never links to its own site: title, picture and r
   const other = sites.find((x) => !x.games)!;
   expect(html).toContain(`<a class="t" href="${esc(other.url)}" target="_blank" rel="noopener noreferrer">`);
 });
+
+describe("typeface", () => {
+  const LINK = '<link rel="stylesheet" href="https://flisk.si/assets/fonts/flisk-sans.css?v=1">';
+  const css = readFileSync(new URL("../src/style.css", import.meta.url), "utf8");
+
+  test("the list and the 404 page link the Flisk Sans stylesheet, and no other font host is loaded", () => {
+    const pages = [page(sites, catalog), readFileSync(new URL("../src/404.html", import.meta.url), "utf8")];
+    for (const html of pages) {
+      expect(html).toContain(LINK);
+      expect(html).not.toMatch(/fontshare|fonts\.googleapis|fonts\.gstatic/);
+    }
+  });
+
+  test("the stylesheet puts Flisk Sans first, with headlines at 450", () => {
+    expect(css).toMatch(/--font-body: "Flisk Sans"/);
+    expect(css).not.toMatch(/Satoshi|JetBrains|DM Sans/);
+    expect(css).toMatch(/h1, h2 \{ font-weight: 450;[^}]*letter-spacing: -0\.016em/);
+  });
+
+  test("the page says GitHub gets the visitor's IP address for the font", () => {
+    expect(page(sites, catalog)).toMatch(/Flisk Sans loads from GitHub[^<]*IP address/);
+  });
+});

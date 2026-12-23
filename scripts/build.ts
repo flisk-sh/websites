@@ -128,12 +128,7 @@ export function page(sites: Site[], c: Catalog): string {
 <meta name="theme-color" content="#0a0a0e" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="preconnect" href="https://api.fontshare.com">
-<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://flisk.si/assets/fonts/flisk-sans.css?v=1">
 <link rel="stylesheet" href="/style.css">
 <script src="/app.js" defer></script>
 <script defer data-domain="websites.flisk.si" src="https://flisk.sh/a.js"></script>
@@ -215,7 +210,7 @@ export function page(sites: Site[], c: Catalog): string {
   <div class="dlg-body" id="compare-body"></div>
 </dialog>
 
-<footer class="site-footer"><div class="wrap">Websites is part of Flisk. List data: ${esc(src.licence)}.</div></footer>
+<footer class="site-footer"><div class="wrap">Websites is part of Flisk. List data: ${esc(src.licence)}. The typeface Flisk Sans loads from GitHub (raw.githubusercontent.com, with its stylesheet from flisk.si), so GitHub receives your IP address.</div></footer>
 <script src="https://flisk.si/assets/footer.js" defer></script>
 </body>
 </html>
